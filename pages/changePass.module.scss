@@ -1,0 +1,125 @@
+/* ChangePassword.css */
+@import "../styles/variable.scss";
+
+.changePasswordContainer {
+    max-width: 400px;
+    // height: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+  }
+
+  .text {
+    color: $primary;
+    margin-bottom: 15px;
+  }
+  
+  .ChangeText {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  .changeInput{
+    margin-bottom: 15px;
+  }
+
+  .inputBox {
+    // height: 4rem;
+    margin-bottom: 8px;
+    text-align: left;
+  }
+
+  
+.goEye {
+  position: absolute;
+  right: 2%;
+  top: 25%;
+  color: $primary;
+  cursor: pointer;
+}
+
+  
+.inputField {
+  // box-shadow: 0 5px 5px -2px rgba(0, 0, 0, 0.2);
+  font-family: $font-family-Regular;
+  // background-color: $placeHolder !important;
+  // color: $placeHolderColor !important;
+  border: 1px solid #dadada;
+  outline: none;
+  font-size: 0.9rem;
+}
+
+.inputField:focus {
+  background-color: $black;
+  color: $black;
+  font-family: $font-family-Regular;
+}
+
+
+.loginButtons {
+  // color: $red;
+  border-radius: 10px;
+  position: relative;
+  // border-color: $primary;
+  border: 1px solid $primary;
+  background: $primary;
+  box-shadow: 0 5px 5px -2px rgba(0, 0, 0, 0.2);
+}
+
+.loginButtonHeading {
+  font-family: $font-family-Regular;
+  color: $white;
+  padding: 5px 0px;
+  // background-color: #05447A;
+  // border-radius: 10%;
+}
+
+.passIcon {
+  // height: 3rem;
+  position: relative;
+}
+.form-control.is-invalid{
+  margin-bottom: 0px !important;
+  background-image: none;
+}
+
+
+  
+  .changeLabel {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+  }
+  
+  .fieldInput {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+  
+  .changePasswordButton {
+    width: 100%;
+    padding: 10px;
+    background-color: #4caf50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+  }
+  
+  .changePasswordButton:hover {
+    background-color: #45a049;
+  }
+  
+  .changePasswordMessage {
+    // margin-top: 10px;
+    text-align: start;
+    color:red;
+    margin-bottom: 2px;
+  }
+  

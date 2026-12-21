@@ -1,0 +1,500 @@
+@import "../../../../styles/variable.scss";
+@import "../../../../styles/mixin.scss";
+
+// ---new-------
+.MenuImage {
+  border: 1px solid $primary;
+  width: 2.3rem;
+  padding: 0.4rem;
+  background-color: #fff;
+}
+
+.MenuText {
+  font-family: $font-family-Condensed;
+}
+
+.MenuTextMobile {
+  font-size: 0.6rem;
+  font-family: $font-family-Condensed;
+  color: $red;
+}
+
+.profileDiv {
+  position: relative;
+  display: flex;
+  padding: 5px 0px;
+}
+
+.userName {
+  font-family: $font-family-Regular;
+  font-size: 1rem;
+  color: $text;
+}
+
+.userBox {
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 0px 15px inset;
+  background-color: $userBox;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  margin: auto 10px;
+  overflow: hidden;
+  position: relative;
+}
+
+.userIcon {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  padding-top: 5px;
+  margin-top: 6px;
+}
+
+.userPercentage {
+  position: absolute;
+  bottom: -8%;
+  left: 38%;
+  font-size: 0.8rem;
+  font-family: $font-family-Regular;
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 1px 3px 0px,
+    rgba(0, 0, 0, 0.06) 0px 1px 2px 0px;
+}
+
+.children {
+  width: 100%;
+  background-color: $mainBodyBg;
+}
+
+.children1 {
+  width: 100%;
+  background-color: $mainBodyBg;
+  height: 100%;
+}
+
+.sidebarMenu {
+  height: 100vh;
+  width: 240px;
+  box-shadow: $shadow;
+  position: sticky;
+  top: 0px;
+  overflow-y: auto;
+  background-color: $sidebarBg;
+}
+
+.sidebarCloseMenu {
+  @media only screen and (max-width:767px) {
+    position: fixed;
+    /*style for mobile*/
+  }
+
+  position: sticky;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  max-height: auto;
+  border-right: 1px solid $cardBorder;
+  box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.2);
+}
+
+.userMember {
+  font-family: $font-family-Regular;
+  font-size: 0.8rem;
+  color: $text;
+  opacity: 0.6;
+}
+
+.sidebarMenuOption {
+  font-size: 0.9rem;
+  font-family: $font-family-Condensed;
+  position: relative;
+  cursor: pointer;
+  margin: 0px !important;
+}
+
+.sidebarMenuIcon {
+  width: 35px;
+  height: 35px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  border-radius: 5px;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+
+  svg {
+    width: 20px;
+    height: 20px;
+  }
+
+
+  img {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+.sidebarMenuOptionSmall {
+  position: relative;
+  font-size: 0.7rem;
+  font-family: $font-family-Condensed;
+  cursor: pointer;
+}
+
+.sidebarMenuIconSmall {
+  background-color: transparent;
+  width: 35px;
+  height: 35px;
+  margin: auto;
+  border-radius: 5px;
+  box-shadow: 0px 0px 10px rgba(68, 40, 171, 0.1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  svg {
+    width: 25px;
+    height: 25px;
+  }
+
+  img {
+    width: 25px;
+    height: 25px;
+  }
+}
+
+.LogoFrame {
+  margin: auto;
+  text-align: center;
+  background-color: $sidebarBg;
+}
+
+.Logo {
+  width: 7rem;
+  height: 7rem;
+  cursor: pointer;
+  object-fit: contain;
+  border-radius: 50%;
+  padding: 5px 5px 20px 5px;
+  margin: 5px;
+}
+
+.LogoSmall {
+  width: 3rem;
+  height: 3rem;
+  cursor: pointer;
+  object-fit: contain;
+  border-radius: 50%;
+  padding: 5px 5px 15px 5px;
+  margin: 5px;
+}
+
+.sidebarDiv {
+  overflow-y: auto;
+}
+
+.sidebarDivSmall {
+  max-height: 100vh;
+  overflow-y: auto;
+  overflow-x: hidden;
+  width: 60px;
+
+  .sidebarBox {
+    background-color: transparent;
+    margin: 0px;
+  }
+
+  .active {
+    color: $sidemenuTextActive;
+    background-color: $primary;
+  }
+
+  .inactive {
+    color: $sidemenuText;
+  }
+}
+
+.tooltip {
+  position: absolute;
+  background-color: $primary;
+  color: $sidemenuTextActive;
+  padding: 5px 10px;
+  border-radius: 4px;
+  font-size: 0.7rem;
+  font-family: $font-family-Condensed;
+  font-weight: 600;
+  z-index: 99999;
+  white-space: nowrap;
+  transform: translateY(-50%);
+  /* Adjust as needed */
+  transform: translatex(75%);
+}
+
+.arrowholder {
+  position: absolute;
+  color: $sidemenuTextActive;
+  padding: 5px 10px;
+  border-radius: 4px;
+  font-size: 0.7rem;
+  font-family: $font-family-Condensed;
+  z-index: 99;
+  white-space: nowrap;
+  transform: translateY(-50%);
+  /* Adjust as needed */
+  transform: translatex(80%);
+}
+
+/* width */
+.sidebarDiv::-webkit-scrollbar {
+  width: 7px;
+}
+
+/* Track */
+.sidebarDiv::-webkit-scrollbar-track {
+  border-radius: 10px;
+  background: rgb(211, 195, 195);
+}
+
+/* Handle */
+.sidebarDiv::-webkit-scrollbar-thumb {
+  border-radius: 10px;
+  background: $lightBlue;
+}
+
+/* Handle on hover */
+.sidebarDiv::-webkit-scrollbar-thumb:hover {
+  background: $lightBlue;
+}
+
+// ----------------------
+
+/* width */
+.sidebarDivSmall::-webkit-scrollbar {
+  width: 3px;
+  position: absolute;
+  left: 0px;
+}
+
+/* Track */
+.sidebarDivSmall::-webkit-scrollbar-track {
+  border-radius: 10px;
+  // background: rgb(211, 195, 195);
+}
+
+/* Handle */
+.sidebarDivSmall::-webkit-scrollbar-thumb {
+  border-radius: 10px;
+  // background: $lightBlue;
+  background-color: rgba(0, 0, 0, 0.24);
+}
+
+/* Handle on hover */
+.sidebarDivSmall::-webkit-scrollbar-thumb:hover {
+  background: $lightBlue;
+}
+
+.sidebarBox {
+  cursor: pointer;
+  margin: 5px;
+  border-radius: 10px;
+
+  .sidebarBox {
+    border-top: 0px solid;
+    background-color: transparent;
+    margin: 0px;
+    align-items: center;
+    padding: 2px 5px !important;
+  }
+
+  .active {
+    color: $sidemenuTextActive;
+    background: $card1;
+  }
+
+  .inactive {
+    color: $sidemenuText;
+  }
+
+  &:hover.active {
+    color: $white !important;
+  }
+}
+
+.sidebarBox:hover {
+  color: $chartColor2 !important;
+}
+
+.headerBox {
+  position: sticky;
+  top: 0%;
+  z-index: 9;
+}
+
+@media (max-width: 768px) {
+  .sidebarMenu {
+    width: 100%;
+    height: auto;
+  }
+
+  .sidebarCloseMenu {
+    background-color: $sidebarBg;
+    width: auto;
+    height: 1fr;
+    z-index: 9999;
+  }
+
+  .children {
+    width: 100%;
+  }
+
+  .children1 {
+    width: 100%;
+  }
+}
+
+.hamburgerIcon {
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  color: $lightBlue;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.mainSidebarBox {
+  background-color: $sidebarBg;
+  position: relative;
+}
+
+@media only screen and (min-device-width : 768px) and (max-device-width : 1024px) {
+  .sidebarMenu {
+    width: 100%;
+    height: auto;
+  }
+
+  .sidebarCloseMenu {
+    position: fixed;
+    background-color: $white;
+    width: auto;
+    height: 1fr;
+    z-index: 9999;
+  }
+
+  .children {
+    width: 100%;
+  }
+
+  .children1 {
+    width: 100%;
+  }
+
+  .closeSidebar {
+    width: 100px;
+  }
+
+  .closeSidebarContainer {
+    width: calc(100% - 100px);
+  }
+
+  .openSidebar {
+    width: 0px;
+  }
+
+  .openSidebarContainer {
+    width: calc(100% - 240px);
+  }
+}
+
+.closeSidebarContainer {
+  width: calc(100% - 240px);
+}
+
+.openSidebarContainer {
+  width: calc(100% - 240px);
+}
+
+.NotLoggedInSidebarContainer {
+  width: 100%;
+  height: 100%;
+
+  .mainFrame {
+    margin: 0px;
+    min-height: 100% !important;
+    max-width: 1366px;
+    width: 100%;
+    justify-self: center;
+  }
+
+  .children {
+    min-height: 100vh !important;
+  }
+}
+
+.arrowDropdown {
+  position: absolute;
+  right: 0%;
+}
+
+.arrowDropdownCloseSidebar {
+  position: absolute;
+  right: 10%;
+  top: 0%;
+}
+
+.sidebarContent {
+  position: relative;
+}
+
+.sidebarSubMenuOpen {
+  height: 0;
+  overflow: hidden;
+}
+
+.sidebarSubMenuClosed {
+  height: auto;
+  padding: 10px !important;
+  border-top: 1px solid $cardBorder;
+
+  &:first-child {
+    border-top: 0px solid;
+  }
+}
+
+.submenuClose {
+  font-family: $font-family-Regular;
+  background-color: $submenuBg;
+  border: 1px solid $cardBorder;
+  margin: 0px 5px;
+  border-radius: 10px;
+  position: fixed;
+  left: 90px;
+  margin-top: -60px;
+  width: 120px;
+  text-align: left;
+  box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.2);
+  padding-bottom: 0px !important;
+
+  &::before {
+    content: "";
+    position: absolute;
+    // border: 10px solid #eee;
+    border: 10px solid $cardBorder;
+    border-top-color: transparent;
+    // border-right-color: transparent;
+    border-left-color: transparent;
+    border-bottom-color: transparent;
+    // margin-top: -20px;
+    // left: 50%;
+    left: -10px;
+    margin-top: 10px;
+    margin-left: -10px;
+  }
+}
+
+.sidebarMenuOptionClose:hover {
+  color: $primary;
+}
+
+.mainFrame {
+  @include mainFrame;
+  background-color: $sidebarBg;
+}

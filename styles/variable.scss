@@ -1,0 +1,244 @@
+@font-face {
+  font-family: "InterTightLight";
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url('../fonts/InterTight-Light.ttf');
+}
+
+@font-face {
+  font-family: "IntertightRegular";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('../fonts/InterTight-Regular.ttf');
+}
+
+@font-face {
+  font-family: "IntertightMedium";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('../fonts/InterTight-Medium.ttf');
+}
+
+@font-face {
+  font-family: "IntertightBold";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('../fonts/InterTight-Bold.ttf');
+}
+
+@font-face {
+  font-family: "IntertightBlack";
+  font-style: normal;
+  // font-weight: 700;
+  font-display: swap;
+  src: url('../fonts/InterTight-Black.ttf');
+}
+
+// $font-family: "Roboto","RobotoCondensed", "Roboto Condensed";
+$font-family: "IntertightRegular", "san-serif";
+$font-family-Light: "IntertightLight";
+$font-family-Bold: "IntertightBold";
+$font-family-Condensed: "IntertightRegular";
+$font-family-Regular: "IntertightRegular";
+$font-family-Black: "IntertightBlack";
+$font-family-Medium: "IntertightMedium";
+
+$tabsbgColor: rgba(244, 245, 247, 1);
+// $primary: #a584f3;
+$primary:#09A9C8;
+// $color2: #FFA500;
+// $color2: #e752af;
+$color2: #fff;
+$color3: #8214cb;
+$color4: #48afcd;
+$color5: rgb(245, 184, 73);
+// $secondary: #FFA500;
+// $secondary: #FE6BB9;
+$secondary: #09A9C8;
+$starBoxYellow: rgba(252, 171, 40, 1);
+$lightBlue: #9dcffb;
+$darkBlue2: #0d67a2;
+$exptabbg: #f4f2f2;
+$yellow: #c09335;
+$brown: rgba(200, 160, 78, 1);
+$yellowBright: rgba(238, 242, 64, 1);
+$lime: rgba(198, 240, 32, 1);
+$greenColor: #819410;
+$red: rgba(192, 8, 8, 1);
+$lightGray: #e7e7e7;
+$inputBackground: hsla(190, 91%, 41%, 0.3);
+$grayBorderColor: #adadad;
+// $tableBorder:rgba(233, 236, 239, 1);
+$lightBlack: #202020;
+$black: #000000;
+$lightBlue2: #f0f1ef;
+$lightBlue3: #d9d9d9;
+$LightRed: #d96b6b;
+$lightRed2: #fcfaf5;
+$darkBlue: $primary;
+$white: #ffffff;
+$lightGray: $lightGray;
+$labelInput: #d8dce7c4;
+$tabbg: $lightBlue;
+$tabtrigerbdrcolor: #d2d2d2;
+$lightGreen: #01B81A;
+$greyBorder: #E9ECEF;
+$secondaryRed: #C00808;
+// $sub-background: #ffffff;
+$minRadi: 0.625rem;
+$box-radius: 7px;
+$raddiExplore: 0.375rem;
+$whiteboxRadius: 0.5rem;
+$radiusLg: 20px;
+$buttonColor: rgba(5, 68, 122, 0.1);
+$iconGreen: $secondary; //$greenColor;
+$iconGray: rgba(187, 187, 187, 1);
+$noteTextColor: rgb(163, 163, 163);
+$input: hsla(190, 91%, 41%, 0.3) !important;
+
+/********For Font Size**********/
+$font-sm: 0.7rem;
+$font-xs: 0.6rem;
+$font-xxs: 0.625rem; // 10px
+$inputTextSm: 0.688rem; // 11px
+$font-lg: 0.75rem; // 12px
+$font-md: 0.813rem; // 13px 
+$text-size: 0.875rem; // 14px
+$tableHeadFont: 0.775rem; // 15px
+$font-size: 1rem; // 16px
+$selectFont: $font-size; // 16px
+$font-xl: 1.25rem; // 25px
+$tabContentHead: 0.85rem;
+$boxTitlefs: 1.2rem;
+$buttonFont: $font-sm;
+$smallTextInput: 0.5rem;
+$backgroundColor: #F4F5F7; // backgorun color 
+$normalFont: 0.75rem; // 12px
+
+$tabText: $text-size;
+$inputText: 0.9rem;
+
+$inputTextSm: 0.688rem;
+$darkBlue1: $primary;
+
+// $investinfo-text-color: #b3daff;
+// $active_color: green;
+// $active_color_bg: rgb(0 128 0 / 30%);
+// $inactive_color: red;
+// $inactive_color_bg: rgb(255 0 0 / 30%);
+
+/********For Dark Theme Start**********/
+// $shadow: 0px 0px 20px rgba(255,255,255,0.2);
+$shadow: 0 0.15rem 1.8rem rgba(255, 255, 255, 0.04);
+$text: #ffffff;
+$textDark: #001F3D;
+
+$LoaderBg: rgba(0, 0, 0, 0.8);
+$darkBlueLatest: #111421;
+/*Sidebar*/
+
+// $sidebarBg: rgb(37,40,60);
+// $sidebarBorder: rgb(37,40,60);
+$sidebarBg: #111421;
+$sidebarBorder: #262626;
+$userBox: rgba(255, 255, 255, 0.5);
+// $logoBg: transparent;
+$logoBg: #fff;
+$navItemBg: rgba(255, 255, 255, 0.1);
+$sidemenuText: rgba(255, 255, 255, 0.9);
+$sidemenuTextActive: rgba(255, 255, 255, 0.9);
+$submenuBg: rgba(20, 20, 20, 1);
+
+/*Header*/
+// $headerBg: linear-gradient(to right, rgba(160,32,240,1) 0%, rgba(121, 6, 192,1) 100%);
+$headerBg: #020410;
+$headerBorder: rgba(255, 255, 255, 0);
+$toggleMenu: #fff;
+$count: #ff0000;
+$subHeaderSpace: 0px 0px 0px 0px;
+
+/*main Container*/
+$mainBodyBg: #040407;
+$mainFrameBg: #262626;
+$titleColor: rgba(255, 255, 255, 1);
+
+/*Card*/
+$cardBorder: rgba(50, 50, 50, 1);
+$cardBg: #1e243b;
+$cardBg2: #5d5d5d;
+$innerCardBg: #262626;
+$cardHeaderBorder: rgba(255, 255, 255, 0.1);
+
+$card1: #0a5195;
+$card2: #067593;
+$card3: #09a9c8;
+$card4: #37beb0;
+$card5: #0c6170;
+
+/*Tab*/
+$tabBarBg: $cardBg;
+$tabBg: $cardBg;
+$tabColor: $text;
+$tabTrigerBg: rgba($text, 0.05);
+$tabTrigerBorderColor: #d2d2d2;
+$tabBgActive: $card2;
+$tabActive: $white;
+$tabBarRadius: $radiusLg;
+
+/*Modal*/
+$modalBg: $cardBg;
+$modalHeader: $cardBg;
+$modalFooter: $cardBg;
+$modalBorder: $cardHeaderBorder;
+
+/*Button*/
+$button: $color3;
+$button2: $color2;
+
+/*Input*/
+// $inputLabel: #d8dce7c4;
+$inputLabel: $white;
+// $input: rgba($white, 0.1);
+$inputColor: $white;
+$inputText: rgba($white, 1);
+// $inputBorder: rgba($white, 0.4);
+$inputBorder: $input;
+$placeHolder: #f3f6f8;
+$placeHolderColor: #818283;
+$disable: $grayBorderColor;
+$inputFontSize: $text-size;
+
+$selectOption: $white;
+
+/*Table*/
+$tableBg: $cardBg;
+$tableHead: $cardBg;
+$tableBorder: rgba($white, 0.3);
+
+/*Chart*/
+// $chartBg: rgba(50,50,50,1);
+$chartBg: rgba(255, 255, 255, 0.05);
+$chartBorder: rgba(50, 50, 50, 1);
+
+$chartColor1: $card1;
+$chartColor2: $card2;
+$chartColor3: $card3;
+$chartColor4: $card4;
+$chartColor5: $card5;
+
+// $schemeA: #c97dba;
+// $schemeB: #994087;
+// $schemeCommon: #B44C9F;
+
+$schemeA: $card4;
+$schemeB: $card1;
+$schemeCommon: #067593;
+// $schemeCommon: $white;
+
+/*New Tabs*/
+$tabBgContainer: #0f4053;
+$tagBgActive: $secondary

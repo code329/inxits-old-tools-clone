@@ -1,0 +1,152 @@
+@import "../../../../styles/mixin.scss";
+@import "../../../../styles/variable.scss";
+
+.menu {
+  position: relative;
+  z-index: 999;
+}
+
+.form-check {
+  padding-left: 0px !important;
+}
+
+.menuButton {
+  // background-color: rgba($lightBlue, 0.1) !important;
+  @include button1;
+  border: none;
+  cursor: pointer;
+  // font-size: 1rem;
+  // color: $primary !important;
+  border-radius: $raddiExplore !important;
+  // border: 1px solid $primary !important;
+}
+
+.btnRightIcon {
+  // background-color: #fff;
+  border-radius: 50%;
+  margin: 0px -5px 0px 10px;
+  padding: 2px;
+
+  svg {
+    width: 20px;
+    height: 20px;
+    // background-color: #fff;
+    border-radius: 50%;
+    margin: -2px -2px 0px 0px;
+  }
+}
+
+.navFilter {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  // background-color: #ffffff;
+  background-color: $black;
+  // box-shadow: 0px 8px 10px 0px rgba(0, 0, 0, 0.1);
+  box-shadow: $shadow;
+  z-index: 1;
+  border-radius: 10px;
+  width: 200px;
+  overflow: hidden;
+  overflow-y: scroll;
+  height: 300px;
+}
+
+// .navList:first-child{
+//   border-top-left-radius: inherit;
+//   border-top-right-radius: inherit;
+// }
+.columnMenuTitle {
+  // border-bottom: 2px solid $grayBorderColor !important;
+  font-weight: 600;
+  // background-color: $backgroundColor;
+  background-color: $tableBorder;
+}
+
+.navListFilter {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+  // overflow: hidden;
+  // overflow-y: scroll;
+  // height: 300px;
+
+  li {
+    border-bottom: 1px solid $tableBorder;
+    font-size: $normalFont;
+    padding: 2px 10px;
+    display: flex;
+    align-items: center;
+    text-wrap: nowrap;
+
+    a {
+      text-decoration: none;
+      color: $black;
+      padding: 5px 10px;
+      cursor: pointer;
+    }
+
+    label {
+      text-decoration: none;
+      // color: $black;
+      color: $text;
+      padding: 5px 0px;
+      cursor: pointer;
+      font-weight: 200;
+    }
+  }
+}
+
+.navItemFilter {
+  padding: 0.5rem 1rem;
+  padding: 5px 10px;
+}
+
+.navItemFilter:hover {
+  // background-color: #f0f0f0;
+
+  a {
+    text-decoration: none;
+    color: $greenColor;
+    padding: 5px 10px;
+  }
+}
+
+.iconColorGreen {
+  color: $iconGreen;
+  @include checkboxGreen;
+}
+
+.iconColorGray {
+  color: $iconGray;
+  @include checkboxGray;
+}
+
+.columnBox {
+  background-color: rgba($lightBlue, 0.1) !important;
+  // color: $yellow !important;
+  padding: 5px 10px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  .title {
+    color: $black !important;
+    font-size: $normalFont;
+    font-family: $font-family-Condensed;
+  }
+
+  svg {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+.checkboxGroup {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0px;
+}

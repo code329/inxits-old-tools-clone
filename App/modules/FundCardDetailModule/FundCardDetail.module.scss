@@ -1,0 +1,1172 @@
+@import "../../../styles/variable.scss";
+@import "../../../styles/mixin.scss";
+
+.heading {
+  font-family: $font-family-Regular;
+  color: $primary;
+  font-size: 1.2rem;
+}
+
+.heading span {
+  text-shadow: 0px 4px 6px rgba(192, 8, 8, 0.3);
+}
+
+.label {
+  // @include label;
+  // white-space: nowrap;
+  // margin-right: 10px;
+  // // color: $text !important;
+  // opacity: 0.6;
+  @include label;
+  margin-right: 10px;
+}
+
+.dropdown {
+  @include dropdown;
+  option {
+    @include dropdownOption;
+  }
+}
+
+.switchLabel {
+  font-size: 0.7rem;
+  color: $text;
+  margin: 0px 5px;
+}
+.schemeTitle {
+    color: $text;
+    margin-bottom: 10px;
+}
+.dropdownButton {
+  display: flex;
+  justify-content: space-between;
+  /* Place content and arrow on opposite ends */
+  align-items: center;
+  /* Center vertically */
+  background-color: $lightBlue3 !important;
+  /* Other styling for the content */
+}
+.mainCard {
+  @include Card;
+  margin-bottom: 20px;
+}
+
+.mycard {
+  background-color: $cardBg;
+  padding: 10px;
+  border-radius: $box-radius;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+  // text-align: center;
+  &.mycard1 {
+    // background-color: $color2;
+    background: linear-gradient(102.27deg, #4C3F91 0%, #633F91 100%);
+  }
+  &.mycard2 {
+    background: linear-gradient(102.27deg, #9145B6 0%, #A645B6 100%);
+  }
+  &.mycard3 {
+    // background-color: $color2;
+    background: linear-gradient(102.27deg, #4C3F91 0%, #633F91 100%);
+  }
+  &.mycard4 {
+    background: linear-gradient(102.27deg, #9145B6 0%, #A645B6 100%);
+  }
+}
+.schemeTitle {
+    color: $text;
+    margin-bottom: 10px;
+}
+.schemeName {
+  color: $white;
+  font-family: $font-family-Condensed;
+  position: absolute;
+  right: 0px;
+  bottom: 0px;
+  background-color: rgba($color3, 1);
+  font-size: 0.7rem;
+  padding: 3px 10px 0px 10px;
+  border-radius: 10px 0px 0px 0px;
+}
+.schemeNameB {
+  color: $white;
+  font-family: $font-family-Condensed;
+  position: absolute;
+  right: 0px;
+  bottom: 0px;
+  background-color: rgba($color2, 1);
+  font-size: 0.7rem;
+  padding: 3px 10px 0px 10px;
+  border-radius: 10px 0px 0px 0px;
+}
+.overlapBar {
+  overflow: hidden;
+  margin: 30px 0px 0px 0px;
+  .overlapTitleBar {
+    display: flex;
+    align-items: end;
+    .overlapTitle {
+      color: $text;
+      font-size: 0.765rem;
+      font-family: $font-family-Condensed;
+    }
+  }
+  .overlapProgressBar {
+    margin-top: 5px;
+    display: flex;
+    background-color: $color2;
+    .overlapStrip {
+      height: 20px;
+      background-color: $black;
+    }
+    .schemeA {
+      opacity: 0.1;
+    }
+    .schemeB {
+      opacity: 0.3;
+    }
+    .schemeOverlap {
+      opacity: 0.2;
+      box-shadow: 0px 0px 2px rgba($black, 0.5) inset;
+    }
+  }
+}
+.value {
+  color: $text;
+  font-family: $font-family-Condensed;
+  font-size: 1.25rem;
+}
+.cardTitle {
+  color: $text;
+  padding: 10px 20px;
+}
+.title {
+  color: $color2;
+  padding: 10px 20px;
+}
+
+.accordionItem {
+  font-family: $font-family-Regular;
+  // color: $primary;
+  color: #fff;
+  // overflow: visible !important;
+  border-top: 1px solid rgba($text, 0.2);
+  > div {
+    overflow: visible !important;
+    // background-color: $black;
+    background-color: transparent;
+    padding: 0px 0px 10px 0px;
+    opacity: 0.6;
+  }
+  h3 {
+    background-color: $tabBarBg;
+    border-color: transparent;
+    button {
+      background-color: transparent !important;
+      padding: 10px 0px;
+    }
+  }
+  .labels {
+    font-size: 0.865rem;
+    font-weight: 100 !important;
+  }
+  .values {
+    font-size: 0.865rem;
+    font-weight: 100 !important;
+  }
+
+}
+
+
+.accoheader {
+  font-size: 0.765rem;
+  font-family: $font-family-Regular;
+  color: $text;
+  opacity: 0.5;
+}
+
+
+.actionButton {
+  @include button1;
+  // background-color: $primary;
+  border-radius: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 3px;
+  cursor: pointer;
+  text-align: center;
+  // border: 1px solid $primary;
+  color: $white;
+  font-family: $font-family-Regular;
+  font-size: 0.85rem;
+  padding: 5px 10px;
+}
+
+.bikeIcon {
+  // box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  // background-color: $lightBlue3;
+  // border: blue 1px solid;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  /* height: 0%; */
+  /* padding-top: 100%; */
+  margin: auto;
+  overflow: hidden;
+}
+
+.PortfolioImage {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  padding: 5px;
+}
+
+.PortfoliosmallImage{
+  width: 150%;
+  height: 75%;
+  border-radius: 50%;
+  object-fit: cover;
+  padding: 5px;
+}
+
+.accordionContentHeading {
+  color: $text;
+  font-size: 0.9rem;
+  font-family: $font-family-Condensed;
+}
+
+// .drop {
+//   position: absolute;
+//   right: 0%;
+// }
+
+.accordionText {
+  font-size: 0.9rem;
+  font-family: $font-family-Condensed;
+  color: $text;
+}
+
+.accordionInvestment {
+  font-size: 0.7rem;
+  font-family: $font-family-Regular;
+  background-color: #dfeaf1;
+  border-right: 2px solid $red;
+  color: $black;
+}
+
+.accordionInvestmentAmount {
+  font-size: 0.9rem;
+}
+
+.investedTest {
+  font-family: $font-family-Regular;
+  font-size: 0.9rem;
+  color: $primary;
+}
+
+.investedAmount {
+  font-family: $font-family-Regular;
+  font-size: 1rem;
+  color: $black;
+}
+
+.investedDiv {
+  //   border: 1px solid $red;
+  border-right: 1px solid $red;
+}
+
+.labelRadio {
+  color: $primary;
+  font-size: 0.9rem;
+  font-family: $font-family-Regular;
+}
+
+.radioLabel {
+  color: $primary;
+  font-size: 0.75rem;
+  font-family: $font-family-Regular;
+}
+
+.filterIcon {
+  color: $primary;
+  cursor: pointer;
+  border: none;
+}
+
+.PopoverArrow {
+  color: $red;
+}
+
+.accordianContent {
+  // border: 1px solid $LightRed;
+  border-radius: 5px;
+  // background-color: $white;
+  // height: 7rem !important;
+}
+
+.errorMsg {
+  font-size: 0.6rem;
+  font-family: $font-family-Regular;
+  color: $red;
+}
+
+// .accordianContent[data-state="open"] {
+//   background-color: $red;
+//   height: 7rem !important;
+// }
+
+.contentText {
+  font-size: 0.7rem;
+  color: $text;
+  font-family: $font-family-Condensed;
+  opacity: 0.6;
+}
+
+.contentValue {
+  font-size: 0.9rem;
+  font-family: $font-family-Condensed;
+  color: $text;
+  white-space: nowrap;
+}
+
+.availableAmountText {
+  color: $red;
+  font-size: 0.7rem;
+  font-family: $font-family-Regular;
+}
+
+.availableAmount {
+  color: $black;
+  font-size: 0.9rem;
+  font-family: $font-family-Regular;
+}
+
+.popoverHeading {
+  font-family: $font-family-Condensed;
+  font-size: 0.9rem;
+  color: $red;
+  // display: inline-block;
+  padding-bottom: 1px;
+  position: relative;
+  cursor: pointer;
+}
+
+.popoverHeading::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  // height: 1px;
+  bottom: 0;
+  // left: 25%;
+  border-bottom: 1px solid $yellow;
+}
+
+.dialogHeading {
+  font-family: $font-family-Condensed;
+  font-size: 1.5rem;
+  color: $red;
+  // display: inline-block;
+  padding-bottom: 1px;
+  font-weight: 400;
+  // position: relative;
+  // cursor: pointer;
+}
+
+// .dialogHeading::before {
+//   content: "";
+//   position: absolute;
+//   width: 100%;
+//   // height: 1px;
+//   bottom: 0;
+//   // left: 25%;
+//   border-bottom: 1px solid $yellow;
+// }
+
+.filterApplyClear {
+  color: $red;
+  padding-bottom: 1px;
+  position: relative;
+  cursor: pointer;
+  font-family: $font-family-Regular;
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+
+.filterApplyClear::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  // height: 1px;
+  bottom: 0;
+  // left: 25%;
+  border-bottom: 1px solid $yellow;
+  font-family: $font-family-Regular;
+}
+
+
+.filterButton {
+  @include button2;
+  min-width: 55px !important;
+  height: 32px;
+  // padding: 0px 3px !important;
+  // min-width: 32px !important;
+  // background-color: hsl(190, 91%, 41%, 30%) !important;
+
+  svg {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+.actionButton {
+  @include button1;
+  // background-color: $primary;
+  border-radius: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 3px;
+  cursor: pointer;
+  text-align: center;
+
+  font-family: $font-family-Regular;
+  font-size: 0.85rem;
+  padding: 5px 10px;
+  // background-color: #09A9C8;
+  // color: #001F3D;
+  // border-radius: $box-radius;
+  // border: none;
+  // min-height: 32px;
+  // transition: all ease 0.4s;
+}
+
+.forgotPasswordButton {
+  font-family: $font-family-Condensed;
+  font-size: 0.7rem;
+  color: $primary;
+  // display: inline-block;
+  padding-bottom: 1px;
+  position: relative;
+  cursor: pointer;
+}
+
+.forgotPasswordButton::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  // height: 1px;
+  bottom: 0;
+  // left: 25%;
+  border-bottom: 1px solid $yellow;
+}
+
+.editIcon {
+  background-color: $primary;
+  border-radius: 50%;
+  padding: 3px;
+  border: 1px solid $yellow;
+  cursor: pointer;
+}
+
+.hrTag {
+  border: 1px solid $lightBlue;
+}
+
+.loginButtons {
+  // color: #c00808;
+  border-radius: 10px;
+  position: relative;
+  // border-color: #05447a;
+  border: 1px solid $primary;
+  background: $white;
+  box-shadow: 0 5px 5px -2px rgba(0, 0, 0, 0.2);
+  // width: 100%;
+}
+
+.loginButtonHeading {
+  color: $primary;
+  font-family: $font-family-Condensed;
+  font-size: 0.9rem;
+}
+
+.loginIcon {
+  position: absolute;
+  right: 10%;
+  top: 25%;
+  color: $yellow;
+  font-family: $font-family-Regular;
+}
+
+.imageIcon {
+  width: 100%;
+  height: 2rem;
+}
+
+.headText {
+  font-family: $font-family-Regular;
+  font-size: 0.9rem;
+  color: $black;
+}
+
+.equityText {
+  background-color: $red;
+  color: $white;
+  border-radius: 10px;
+  font-size: 0.7rem;
+  font-family: $font-family-Regular;
+}
+
+.midCapText {
+  font-family: $font-family-Regular;
+  background-color: #f9e6e6;
+  color: $black;
+  border-radius: 10px;
+  font-size: 0.7rem;
+}
+
+.dilogBoxTag {
+  border: 1px solid $yellow;
+}
+
+.inputLabel {
+  font-size: 0.9rem;
+  font-family: $font-family-Regular;
+  color: $primary;
+}
+
+.inputField {
+  background-color: $placeHolder;
+  box-shadow: 0 5px 5px -2px rgba(0, 0, 0, 0.2);
+  font-family: $font-family-Regular;
+  background-color: #9dcffb29 !important;
+  color: $black;
+  border: 1px solid $white;
+  outline: none;
+  font-size: 0.9rem;
+}
+
+.inputDate[type="date"] {
+  background-color: $lightGray;
+  box-shadow: 0 5px 5px -2px rgba(0, 0, 0, 0.2);
+  font-family: $font-family-Regular;
+  background-color: #9dcffb29 !important;
+  // color: $primary;
+  border: 1px solid #fff;
+  outline: none;
+  font-size: 0.9rem;
+}
+
+.inputDate[type="date"]::-webkit-calendar-picker-indicator {
+  color: $red !important;
+}
+
+.inputField:focus {
+  background-color: $white;
+  font-family: $font-family-Regular;
+}
+
+.inputField::placeholder {
+  color: $placeHolderColor;
+  font-size: 0.9rem;
+  font-family: $font-family-Regular;
+}
+
+// .label {
+//   color: $primary;
+//   font-size: 0.7rem;
+//   font-family: $font-family-Regular;
+// }
+
+.inputGroup {
+  background-color: #e6edf2;
+  color: $primary;
+  border: 1px solid $white;
+  font-size: 0.7rem;
+}
+
+.inputGroupLumpsum {
+  box-shadow: 0 5px 5px -2px rgba(0, 0, 0, 0.2);
+  background-color: #e6edf2;
+  color: $primary;
+  border: 1px solid $white;
+  font-size: 0.7rem;
+}
+
+.inputLabelAmount {
+  color: $red;
+  font-size: 0.7rem;
+}
+
+.radioInput {
+  color: $primary;
+  border: 1px solid $primary;
+  // background-color: $lightBlue3;
+  cursor: pointer;
+}
+
+.popOverContent {
+  background-color: $lightRed2;
+  border: 1px solid $red;
+  border-radius: 5px;
+}
+
+.editIconLabel {
+  color: $primary;
+  font-size: 0.7rem;
+  font-family: $font-family-Condensed;
+  // font-weight: bold;
+  cursor: pointer;
+}
+
+.editIconLabel:hover {
+  color: $red;
+  transform: translateY(-3px);
+  // box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.popoverFooter {
+  font-size: 0.6rem;
+  font-family: $font-family-Regular;
+  color: $red;
+}
+
+.dropdown {
+  @include dropdown;
+  option {
+    @include dropdownOption;
+  }
+}
+
+.dropdownFilter {
+  background-color: #d3d2d2;
+  box-shadow: 0 5px 5px -2px rgba(0, 0, 0, 0.2);
+  font-family: $font-family-Regular;
+  background-color: #9dcffb29 !important;
+  color: #4d4141;
+  border: 1px solid #fff;
+  outline: none;
+  font-size: 0.7rem;
+  padding: 0.2rem 0.5rem;
+  border-radius: 6px;
+}
+
+.dropdown::placeholder {
+  font-size: 0.5rem;
+}
+
+.jointAccDropdown {
+  width: 15rem;
+}
+
+.PopoverClose {
+  font-family: inherit;
+  border-radius: 100%;
+  height: 20px;
+  padding: 0;
+  width: 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: $white;
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  background-color: $primary;
+}
+
+.mainBox {
+  border: 1px solid #a8a8a8;
+  border-radius: 5px;
+  margin: 20px;
+  // padding: 20px;
+}
+
+.transactSection {
+  cursor: pointer;
+}
+
+.transact {
+  color: $red;
+  font-size: 0.7rem;
+  font-family: $font-family-Regular;
+}
+
+.transactIcon {
+  color: $primary;
+}
+
+.transactPopover {
+  border: 1px solid $primary;
+  padding: 0.2rem;
+  background-color: #f0f1ef;
+}
+
+.noDataDiv {
+  position: relative;
+  height: 50vh;
+}
+
+.noData {
+  position: absolute;
+  top: 50%;
+  left: 45%;
+  font-size: 1rem;
+  font-family: $font-family-Regular;
+}
+
+.filterGroupBy {
+  color: $red;
+  font-size: 0.7rem;
+  font-family: $font-family-Regular;
+}
+
+.paymentCard {
+  position: relative;
+  background-color: $LightRed;
+  border-radius: $box-radius;
+  height: 100px;
+  //   padding: 10px 5px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  align-items: center;
+  text-align: center;
+
+  p {
+    font-size: small;
+    color: white;
+  }
+}
+
+.tick {
+  position: absolute;
+  right: -12px !important;
+  top: -12px;
+  /* width: 20px; */
+  /* height: 25px; */
+  background-color: $lightBlue2;
+  /* left: 0; */
+  border-radius: 20px;
+  display: inline-block;
+}
+
+.filtermode {
+  filter: grayscale(1) opacity(0.5);
+}
+
+.BankDiv {
+  cursor: pointer;
+}
+
+
+
+/////////////////////  new css ///////////////////////////
+
+.Title {
+  color: $primary;
+  font-family: $font-family-Condensed;
+  font-size: 1.3rem;
+  // background-color: #eee;
+  // padding-top: 1rem;
+  // margin-top: -1rem;
+  // padding-bottom: 100px;
+}
+
+.mainCard {
+  @include Card;
+}
+
+.mainCardTab {
+  @include tabCard;
+  border-top: 1px solid rgba($grayBorderColor, 0.2);
+}
+
+.checkboxGroup {
+  display: flex;
+  // justify-content: center;
+  align-items: center;
+  margin: 5px 10px 5px 0px;
+
+  label {
+    display: flex;
+    cursor: pointer;
+    font-weight: 200;
+    font-family: $font-family-Condensed;
+    span {
+      display: block;
+      padding-left: 5px;
+      color: $text;
+      font-size: 14px;
+      width: calc(100% - 24px);
+    }
+    svg {
+      width: 24px;
+      height: 24px;
+    }
+  }
+}
+
+.iconColorGreen {
+  color: $iconGreen;
+  @include checkboxGreen;
+  margin-right: 5px;
+}
+
+.iconColorGray {
+  color: $iconGray;
+  @include checkboxGray;
+  margin-right: 5px;
+}
+
+.filterSection {
+  padding: 10px 15px;
+}
+
+.holdingWidth{
+  // width: 320px;
+  // max-width: 250px;
+  font-family: $font-family-Condensed;
+}
+
+.separator {
+  border-bottom: 1px solid $cardBorder;
+}
+
+.tableTextBlue {
+  font-size: $font-size;
+  font-family: $font-family-Regular;
+  color: $black;
+}
+
+.dialogIcon {
+  @include icon;
+}
+
+.expTblButtons {
+  @include iconContBtn;
+}
+
+.exploreIconBox {
+  // background-color: rgb(255, 255, 255);
+  border-radius: 100%;
+  // position: relative;
+  padding: 0px;
+  // width: 100%;
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.exporeButtonHeading {
+  @include buttonHeading;
+  font-weight: 700;
+}
+
+.portFolioMenuexporeButtonHeading {
+  @include portfolioMenubuttonHeading;
+  font-weight: 700;
+}
+
+.newGoal {
+  max-height: 40rem;
+  overflow-y: auto;
+}
+
+.menu {
+  position: relative;
+  z-index: 999;
+  display: flex;
+  button {
+    background-color: transparent;
+    color: $primary;
+    border: 1px solid $primary;
+  }
+}
+
+.nav {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  // background-color: #ffffff;
+  background-color: $cardBg;
+  box-shadow: 0px 8px 10px 0px rgba(0, 0, 0, 0.1);
+  z-index: 1;
+  border-radius: 10px;
+  // width: 150px;
+}
+
+.navList {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+  // overflow: hidden;
+  // overflow-y: scroll;
+  // height: 300px;
+  display: flex;
+
+  li {
+    // border-bottom: 1px solid $tableBorder;
+    font-size: $normalFont;
+    padding: 2px 0px;
+    display: flex;
+    align-items: center;
+    text-wrap: nowrap;
+
+    > div {
+      padding-left: 0px !important;
+    }
+
+    a {
+      text-decoration: none;
+      color: $text;
+      padding: 5px 10px;
+      cursor: pointer;
+    }
+
+    label {
+      text-decoration: none;
+      color: $text;
+      padding: 2px 0px 2px 2px;
+      cursor: pointer;
+      font-weight: 200;
+      border: 1px solid $secondary;
+      border-radius: 20px;
+    }
+  }
+}
+
+.sortListNav {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background-color: #ffffff;
+  box-shadow: 0px 8px 10px 0px rgba(0, 0, 0, 0.1);
+  z-index: 1;
+  border-radius: 10px;
+  width: 350px;
+  padding: 15px;
+  .col {
+    padding-top: 5px;
+  }
+}
+
+
+.sortListNavList {
+  list-style-type: none;
+  padding: 0;
+  margin: 15px;
+  cursor: pointer;
+  overflow: hidden;
+  // overflow-y: scroll;
+  height: 250px;
+
+  // li {
+  //   // border-bottom: 1px solid $tableBorder;
+  //   font-size: $normalFont;
+  //   padding: 2px 10px;
+  //   display: flex;
+  //   align-items: center;
+  //   text-wrap: nowrap;
+
+  //   a {
+  //     text-decoration: none;
+  //     color: $black;
+  //     padding: 5px 10px;
+  //     cursor: pointer;
+  //   }
+
+  //   label {
+  //     text-decoration: none;
+  //     color: $black;
+  //     padding: 5px 0px;
+  //     cursor: pointer;
+  //     font-weight: 200;
+  //   }
+  // }
+}
+
+.btnRightIcon {
+  // background-color: #fff;
+  border-radius: 50%;
+  margin: 0px -5px 0px 10px;
+  padding: 2px;
+  cursor: pointer;
+
+  svg {
+    width: 20px;
+    height: 15px;
+    // background-color: #fff;
+    border-radius: 50%;
+    margin: -2px -2px 0px 0px;
+    fill: $primary !important;
+    circle {
+      fill: $primary !important;
+    }
+    path {
+      fill: $primary !important;
+    }
+  }
+}
+
+.badgeStyle {
+  border: 1px solid #b4b4b4;
+  color: #999999 !important;
+  background-color: white !important;
+}
+
+.folioBox {
+  border: 1px solid #b4b4b4;
+  margin: 0px 135px 0px 135px;
+  border-radius: 15px;
+}
+
+.inputGroup {
+  background-color: $primary;
+  color: $white;
+  border: 1px solid $white;
+  font-size: 0.7rem;
+}
+
+.inputField {
+  background-color: $labelInput;
+  // box-shadow: 0 5px 5px -2px rgba(0, 0, 0, 0.2);
+  font-family: $font-family-Regular;
+  background-color: $placeHolder !important;
+  color: $black;
+  border: 1px solid $white;
+  outline: none;
+  font-size: 0.9rem;
+}
+
+.inputField:focus {
+  background-color: $white;
+  font-family: $font-family-Regular;
+}
+
+.inputField::placeholder {
+  color: $placeHolderColor;
+  font-size: 0.9rem;
+  font-family: $font-family-Regular;
+}
+
+.inputDate[type="date"] {
+  background-color: $lightGray;
+  box-shadow: 0 5px 5px -2px rgba(0, 0, 0, 0.2);
+  font-family: $font-family-Regular;
+  background-color: #9dcffb29 !important;
+  // color: $primary;
+  border: 1px solid #fff;
+  outline: none;
+  font-size: 0.9rem;
+}
+
+.inputDate[type="date"]::-webkit-calendar-picker-indicator {
+  color: $red !important;
+}
+
+.dialogButtons {
+  color: $white;
+  border-radius: 30px;
+  position: relative;
+  // border-color: #05447a;
+  border: 1px solid $primary;
+  background: $primary;
+  box-shadow: 0 5px 5px -2px rgba(0, 0, 0, 0.2);
+}
+
+.dialogButtonHeading {
+  color: $white;
+}
+
+.dialogIconBox {
+  background-color: rgb(255, 255, 255);
+  border-radius: 100%;
+  // position: relative;
+  padding: 5px;
+  // width: 100%;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dialogIcon2 {
+  color: $yellow;
+  width: 30px;
+  height: 30px;
+}
+
+.RedeemBox {
+  border: 1px solid #f8f8f8;
+  margin: 0px 15px 0px 15px;
+  border-radius: 15px;
+  padding: 5px 25px 5px 25px;
+  background-color: #f8f8f8;
+}
+
+.RedeemOption {
+  margin: 0px 15px 0px 15px;
+}
+
+.SwitchBox {
+  border: 1px solid #f8f8f8;
+  margin: 0px 15px 0px 15px;
+  border-radius: 15px;
+  padding: 5px 15px 5px 15px;
+  background-color: #f8f8f8;
+}
+
+.sortList {
+  border: 1px solid $primary;
+  border-radius: 15px;
+  padding: 0px 5px;
+  cursor: pointer;
+}
+
+.ActiveSortList{
+   background-color: $primary; 
+   color: white;
+}
+
+.bb {
+  border-bottom: 1px solid rgba($grayBorderColor, 0.2);
+}
+
+.grayText {
+  color: $placeHolderColor !important;
+}
+
+// prgressbar css
+.progressBar {
+  width: 100%;
+  height: 5px;
+  background-color: #f0f0f0;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress {
+  height: 100%;
+  background-color: #4caf50;
+  /* Green color */
+  transition: width 0.3s ease-in-out;
+}
+
+.iconColorGreen {
+  color: $iconGreen;
+  @include checkboxGreen;
+}
+
+.iconColorGray {
+  color: $iconGray;
+  @include checkboxGray;
+}

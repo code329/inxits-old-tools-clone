@@ -1,0 +1,189 @@
+@import "../../../../../../../../styles/variable.scss";
+@import "../../../../../../../../styles/mixin.scss";
+ 
+  .AccordionRoot {
+    border-radius: 6px;
+    width: 300px;
+    background-color: var(--mauve-6);
+    box-shadow: 0 2px 10px var(--black-a4);
+  }
+  
+  .AccordionItem {
+    overflow: hidden;
+    margin-top: 1px;
+    @include Card;
+    background-color: $innerCardBg;
+  }
+  
+  .AccordionItem:first-child {
+    margin-top: 0;
+    border-top-left-radius: 4px;
+    border-top-right-radius: 4px;
+    
+  }
+  
+  .AccordionItem:last-child {
+    border-bottom-left-radius: 4px;
+    border-bottom-right-radius: 4px;
+  }
+  
+  .AccordionItem:focus-within {
+    position: relative;
+    z-index: 1;
+    @include Card;
+    // box-shadow: 0 0 0 2px var(--mauve-12);
+    background-color: $innerCardBg;
+  }
+  
+  .AccordionHeader {
+    display: flex;
+  }
+  
+  .AccordionTrigger {
+    font-family: inherit;
+    background-color: transparent;
+    padding: 0 20px;
+    height: 45px;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 15px;
+    line-height: 1;
+    color: var(--violet-11);
+    box-shadow: 0 1px 0 var(--mauve-6);
+    // background-color: white;
+    width: 100%;
+    border: 0;
+    .content p{
+        text-align: start;
+        @include noteBox;
+        font-size: $minRadi !important;
+        color: rgba($text, 0.5);
+      }
+      .content p.dark{
+        @include noteBox;
+        font-size: $tableHeadFont !important;
+        color: $text;
+      }
+  }
+  
+  .AccordionTrigger:hover {
+    background-color: var(--mauve-2);
+  }
+  
+//   .AccordionContent {
+//     overflow: hidden;
+//     font-size: 15px;
+//     color: var(--mauve-11);
+//     background-color: var(--mauve-2);
+//   }
+//   .AccordionContent[data-state='open'] {
+//     animation: slideDown 300ms cubic-bezier(0.87, 0, 0.13, 1);
+//   }
+//   .AccordionContent[data-state='closed'] {
+//     animation: slideUp 300ms cubic-bezier(0.87, 0, 0.13, 1);
+//   }
+  
+//   .AccordionContentText {
+//     padding: 15px 20px;
+//   }
+  
+  .AccordionChevron {
+    color: var(--violet-10);
+    transition: transform 300ms cubic-bezier(0.87, 0, 0.13, 1);
+  }
+  .AccordionTrigger[data-state='open'] > .AccordionChevron {
+    transform: rotate(180deg);
+  }
+  .mainCard{
+    @include Card;
+    padding: 30px;
+}
+.btnClass{
+    margin: 0px;
+    padding: 0px;
+}
+.sliderButton {
+    // background-color: rgba($primary, 0.5) !important;
+    @include button1;
+    color: $text !important;
+    padding: 0px 7px !important;
+  
+    svg {
+      width:18px;
+      height:18px;
+    }
+  }
+  .accordianSlider {
+    // z-index: 0;
+    // box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.1) inset;
+    // padding: 10px;
+      p{
+      @include smallText;
+       margin: 0;
+       color: green;
+      }
+    // p:nth-child(odd) {
+    //   @include smallText;
+    //   margin: 0;
+    // }
+    // p:nth-child(even) {
+    //   @include xsText;
+    //   margin: 0;
+    // }
+    .note {
+      @include noteBox;
+      padding: 0px !important;
+      color: green;
+     
+     }
+    .content p{
+        @include noteBox;
+        font-size: $minRadi !important;
+        color: rgba($black, 0.5) !important;
+      }
+      .content p.dark{
+        @include noteBox;
+        font-size: $tableHeadFont !important;
+        color: $black;
+      }
+  }
+
+  .accordianTabs{
+    .note {
+        @include noteBox;
+        padding: 0px !important;
+        color: green;
+       
+       }
+       
+  }
+
+  .AccordionContent {
+    overflow: hidden;
+  }
+  .AccordionContent[data-state='open'] {
+    animation: slideDown 300ms ease-out;
+  }
+  .AccordionContent[data-state='closed'] {
+    animation: slideUp 300ms ease-out;
+  }
+  
+  @keyframes slideDown {
+    from {
+      height: 0;
+    }
+    to {
+      height: var(--radix-accordion-content-height);
+    }
+  }
+  
+  @keyframes slideUp {
+    from {
+      height: var(--radix-accordion-content-height);
+    }
+    to {
+      height: 0;
+    }
+  }

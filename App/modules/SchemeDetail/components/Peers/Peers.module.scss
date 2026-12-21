@@ -1,0 +1,119 @@
+@import "../../../../../styles//variable.scss";
+@import "../../../../../styles/mixin.scss";
+
+.peer{
+    background:$cardBg;
+    border: 1px solid $cardBorder;
+    border-radius: 10px;
+    // padding: 28px 38px;
+    padding: 20px;
+    color: $text;
+    font-family: $font-family-Regular;
+}
+
+.brCard {
+    border-top-left-radius: 0px !important;
+    border-top-right-radius: 0px !important;
+  }
+
+  .customText {
+    font-size: $selectFont;
+    font-weight: 600;
+    line-height: 19px;
+    text-align: left;
+    color:$text;
+    font-family: $font-family-Regular;
+  }
+  
+  .summaryData {
+    font-size: $normalFont;
+    font-weight: 400;
+    line-height: 15px;
+    color: $text;
+    font-family: $font-family-Regular;
+  }
+
+  .headingDetails { 
+    display: flex;
+    gap: 11px;
+    flex-direction: column;
+   }
+
+   .heading{
+    display: flex;
+    justify-content: space-between;
+   }
+
+.TabsList {
+    flex-shrink: 0;
+    display: flex;
+    border: none;
+    // margin-top: 10px;
+    flex: 1;
+    align-items: center;
+    justify-content: start;
+    line-height: 1;
+    border: none;
+    font-size: 14px;
+    line-height: 17px;  
+    margin-left: 0px;
+    font-family: $font-family-Condensed;
+    color: $darkBlue ;
+    gap:10px;
+  }
+  
+  .TabsTrigger {
+    font-family: $font-family-Condensed;
+    border: none;
+    padding: 8px 40px;
+    color: $darkBlue ;
+    background-color: $backgroundColor;
+    border-radius: 6px;
+    @include button1;
+  }
+
+  .peerText{
+    font-weight: 500;
+    font-size: $font-size;
+    line-height: 19px;
+  }
+
+  .score {
+    background-color: $primary;
+    color: $white;
+    font-size: 0.7rem;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 100%;
+    line-height: 30px;
+    margin-left: 10px;
+  }
+
+  .box{
+    font-family: $font-family-Regular;
+    border: 1px solid $tableBorder;
+    border-radius: $box-radius;
+
+    :global {
+      .ant-table-thead  {
+        box-shadow: 0px 0px 15px 0px #0000000D;
+      }
+    }
+
+    :global {
+      .ant-table-thead .ant-table-cell {
+        background-color: $tableBg !important;
+        color: $text;
+        border-bottom: 3px solid $tableBorder;
+      }
+      .ant-table-tbody .ant-table-cell {
+        background-color: $tableBg !important;
+        color: $text;
+        border-bottom: 1px solid $tableBorder;
+      }
+    }
+  }
+  

@@ -1,0 +1,298 @@
+@import "../../../../styles/variable.scss";
+@import "../../../../styles/mixin.scss";
+
+.Logo {
+  width: 5.5rem;
+}
+
+.logoSmall {
+  width: 2.5rem;
+}
+
+.mainHeaderBox {
+  width: 100%;
+  background: $headerBg;
+  border-bottom: 1px solid $headerBorder;
+}
+
+.HeaderStyle {
+  width: 100%;
+}
+
+.badgeBorder {
+  font-size: 0.7rem;
+  font-weight: bold;
+}
+
+.basketIcon {
+  color: $lightBlue;
+  position: relative;
+  cursor: pointer;
+}
+
+.Profile {
+  cursor: pointer;
+}
+
+.Username {
+  font-family: $font-family-Regular;
+  color: #fff;
+  font-size: 0.8rem;
+}
+
+.Designation {
+  color: $lightBlue;
+  font-family: $font-family-Regular;
+  font-size: 0.7rem;
+}
+
+.ToggleMenu {
+  color: $toggleMenu;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.ListStyle {
+  color: #fff;
+  font-family: $font-family-Condensed;
+  font-size: 0.8rem;
+}
+
+.logoutBtn {
+  border: none;
+  background-color: transparent;
+  margin: 0rem !important;
+  padding: 0rem !important;
+  color: #FFF;
+}
+
+.logoutBtn:hover {
+  color: #c09335;
+}
+
+@media only screen and (min-device-width: 451px) and (max-device-width: 960px) {
+  .logo img {
+    width: 80%;
+  }
+}
+
+//
+// ----------------
+@media (max-width: 450px) {
+  .Username {
+    font-size: 0.6rem;
+  }
+
+  .Designation {
+    font-size: 0.5rem;
+  }
+}
+
+// New CSS Added
+.userDetail {
+  font-family: $font-family-Regular;
+  font-size: 0.7rem;
+  color: #FFF;
+}
+
+.borderLine {
+  color: #c09335;
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.userProfil {
+  background-color: transparent;
+  border: none;
+
+  path {
+    fill: $white !important;
+  }
+}
+
+.userIcon {
+  cursor: pointer;
+}
+
+.DropDownStyle {
+  width: auto;
+  position: absolute;
+  top: 90%;
+  right: 0%;
+  list-style: none;
+  border-radius: $box-radius;
+  transition: all 0.15s ease 0s;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+  border: 1px solid $cardBorder;
+  overflow: hidden;
+
+  .ListStyle {
+    &:hover {
+      border: 0px solid !important;
+
+      .DDBtn {
+        background-color: $card2;
+        opacity: 0.7;
+      }
+    }
+
+    .DDBtn {
+      background-color: $cardBg;
+      padding: 10px;
+      color: $text;
+      display: block;
+      border: 0px;
+      width: 100%;
+      text-align: left;
+    }
+  }
+}
+
+.DropDownStyle li.ListStyle:hover {
+  background-color: #FFF;
+  color: #c09335;
+  border: 1px solid #c09335;
+  transition: all 0.15s ease 0s;
+}
+
+.DropDownStyle li.ListStyle:hover li {
+  background-color: #FFF;
+  color: #c09335;
+  transition: all 0.15s ease 0s;
+}
+
+.userDiv {
+  position: relative;
+  cursor: pointer;
+  margin: auto 5px;
+  background-color: $cardBg;
+  padding: 5px;
+  border-radius: $box-radius;
+}
+
+.userDropdownIcon {
+  position: absolute;
+  bottom: 7%;
+  right: -5%;
+  color: #FFF;
+}
+
+.notificationCount {
+  position: absolute;
+  top: -3px;
+  right: -5px;
+  padding: 3px 3px;
+  border: 2px solid $count;
+  border-radius: 50%;
+  // background-color: $red;
+  background-color: $count;
+  color: $white;
+  font-size: 0.45rem;
+  display: inline-block;
+  line-height: 0px;
+}
+
+.notificationCount span {
+  display: inline-block;
+  padding-top: 50%;
+  padding-bottom: 50%;
+  margin-left: 0.1rem;
+  margin-right: 0.1rem;
+}
+
+.cartCount {
+  position: absolute;
+  top: -3px;
+  right: -5px;
+  padding: 1px 1px;
+  border: 2px solid $count;
+  border-radius: 50%;
+  background-color: $count;
+  color: $white;
+  font-size: 0.45rem;
+  display: inline-block;
+  line-height: 0px;
+}
+
+.cartCount span {
+  display: inline-block;
+  padding-top: 50%;
+  padding-bottom: 50%;
+  margin-left: 0.1rem;
+  margin-right: 0.1rem;
+}
+
+.userName {
+  font-family: $font-family-Regular;
+  font-size: 1rem;
+  color: #FFF;
+  align-items: center;
+}
+
+.userMember {
+  font-family: $font-family-Regular;
+  font-size: 0.8rem;
+  color: $text;
+  opacity: 0.6;
+}
+
+.userProfileBox {
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 0px 15px inset;
+  background-color: $userBox;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  overflow: hidden;
+  position: relative;
+}
+
+.userIconBox {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  padding-top: 5px;
+}
+
+[anim="glow"]:not(.toggled) {
+  animation: glow var(--ease-elastic-in-1) 600ms infinite alternate;
+}
+
+@keyframes glow {
+  50% {
+    box-shadow: 0 0 40px hsl(12, 100%, 60%);
+  }
+}
+
+.LogoFrame {
+  margin: auto;
+  text-align: center;
+  // background-color: $sidebarBg;
+}
+
+.Logo {
+  width: 6rem;
+  height: 5rem;
+  cursor: pointer;
+  object-fit: contain;
+  border-radius: 50%;
+  padding: 5px 5px 5px 5px;
+  margin: 5px;
+}
+
+.actionButton {
+  @include button1;
+  min-width: 55px;
+  height: 32px;
+  border-radius: 3px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 3px;
+  cursor: pointer;
+  text-align: center;
+  color: $white;
+  font-family: $font-family-Regular;
+  font-size: 0.85rem;
+  padding: 6px 10px;
+}

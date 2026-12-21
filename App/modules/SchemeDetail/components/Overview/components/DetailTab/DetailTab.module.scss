@@ -1,0 +1,253 @@
+@import "../../../../../../../styles/variable.scss";
+@import "../../../../../../../styles/mixin.scss";
+.TabsRoot {
+    // background-color: $tabsbgColor !important;
+    z-index: 1;
+    // border-radius:  0px 0px 10px 10px !important;
+    // padding-bottom: 10px;
+    }
+    .Tab {
+      padding: 6px;
+      color: $text;
+      font-size: 14px;
+      border-radius: $box-radius 0 0 $box-radius;
+      cursor: pointer;
+      font-family: $font-family-Regular;
+    }
+    .TabActive {
+      background-color: $cardBg;
+    }
+    .TabsList {
+      flex-shrink: 0;    
+      border: none;
+      font-family: inherit;
+    //   margin-top: 10px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: start;
+      justify-content: start;
+      line-height: 1;
+      border: none;
+    //   font-size: 1rem;
+      margin-left: 0px;
+      font-family: $font-family-Condensed;
+    }
+    .TabsTrigger {
+      font-family: $font-family-Condensed;
+      border: none;
+      padding: 10px 20px;
+      background-color: transparent;
+    //   border-radius: 6px;
+    }
+    
+    .TabsTrigger[data-state="active"] {
+      background-color: rgba($white, 1);
+      font-family: $font-family-Condensed;
+      // border-color:  rgba($tabtrigerbdrcolor, 0.5);
+      border: none;
+      border-width: 0px;
+      color: $primary;
+      font-weight: 400;
+     width: 100%;
+     text-align: left;
+      // border-radius: 6px;
+      // border-top-left-radius: 10px;
+      // border-top-right-radius: 10px;
+    
+      // box-shadow:
+      // rgba(60, 64, 67, 0.3) 0px 1px 2px 0px,
+      // rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+    }
+.mainCard{
+    @include Card;
+    padding: 30px;
+    background-color: $chartBg;
+}
+.schemeTabContent {
+  background-color: $tabBarBg;
+  border: 1px solid $cardBorder !important;
+  border-radius: 20px !important;
+}
+.performanceSlider {
+    // z-index: 0;
+    // box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.1) inset;
+    // padding: 10px;
+  
+    p:nth-child(odd) {
+      @include smallText;
+      margin: 0;
+    }
+    p:nth-child(even) {
+      @include xsText;
+      margin: 0;
+    }
+    .note {
+      @include noteBox;
+      padding: 0px !important;
+     
+     }
+    .content p{
+        @include noteBox;
+        font-size: $minRadi !important;
+        color: rgba($text, 0.5);
+      }
+      .content p.dark{
+        @include noteBox;
+        font-size: $tableHeadFont !important;
+        color: $text;
+      }
+  }
+.accordianTabs {
+    // z-index: 0;
+    // box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.1) inset;
+    // padding: 10px;
+  
+    p:nth-child(odd) {
+      @include smallText;
+      margin: 0;
+    }
+    p:nth-child(even) {
+      @include xsText;
+      margin: 0;
+      color: gray;
+    }
+    .note {
+      @include noteBox;
+      padding: 0px !important;
+     
+     }
+    .content p{
+        @include noteBox;
+        font-size: $minRadi !important;
+        color: rgba($text, 0.5);
+      }
+      .content p.dark{
+        @include noteBox;
+        font-size: $tableHeadFont !important;
+        color: $text;
+      }
+  }
+  .mainText {
+    @include titleText;
+    font-size: $text-size !important;
+  }
+  .subText {
+    @include titleText;
+    font-size: $font-md !important;
+  }
+  .smallText {
+    @include titleText;
+    font-size: $inputTextSm !important;
+  }
+
+  
+  @keyframes slideDown {
+    from {
+      height: 0;
+    }
+    to {
+      height: var(--radix-accordion-content-height);
+    }
+  }
+  
+  @keyframes slideUp {
+    from {
+      height: var(--radix-accordion-content-height);
+    }
+    to {
+      height: 0;
+    }
+  }
+  .AccordionRoot {
+    border-radius: 6px;
+    width: 300px;
+    background-color: var(--mauve-6);
+    box-shadow: 0 2px 10px var(--black-a4);
+    button{
+      border: 0px;
+    }
+  }
+  
+  .AccordionItem {
+    overflow: hidden;
+    margin-top: 1px;
+  }
+  
+  .AccordionItem:first-child {
+    margin-top: 0;
+    border-top-left-radius: 4px;
+    border-top-right-radius: 4px;
+  }
+  
+  .AccordionItem:last-child {
+    border-bottom-left-radius: 4px;
+    border-bottom-right-radius: 4px;
+  }
+  
+  .AccordionItem:focus-within {
+    position: relative;
+    z-index: 1;
+    box-shadow: 0 0 0 2px var(--mauve-12);
+  }
+  
+  .AccordionHeader {
+    display: flex;
+  }
+  
+  .AccordionTrigger {
+    font-family: inherit;
+    background-color: transparent;
+    padding: 0 20px;
+    height: 45px;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 15px;
+    line-height: 1;
+    color: var(--violet-11);
+    box-shadow: 0 1px 0 var(--mauve-6);
+    background-color: white;
+    width: 100%;
+  }
+  
+  .AccordionTrigger:hover {
+    background-color: var(--mauve-2);
+  }
+  
+  .AccordionContent {
+    overflow: hidden;
+    font-size: 15px;
+    color: var(--mauve-11);
+    background-color: var(--mauve-2);
+  }
+  .AccordionContent[data-state='open'] {
+    animation: slideDown 300ms cubic-bezier(0.87, 0, 0.13, 1);
+  }
+  .AccordionContent[data-state='closed'] {
+    animation: slideUp 300ms cubic-bezier(0.87, 0, 0.13, 1);
+  }
+  
+  .AccordionContentText {
+    padding: 15px 20px;
+  }
+  
+  .AccordionChevron {
+    color: var(--violet-10);
+    transition: transform 300ms cubic-bezier(0.87, 0, 0.13, 1);
+  }
+  .AccordionTrigger[data-state='open'] > .AccordionChevron {
+    transform: rotate(180deg);
+  }
+
+  .objective{
+    color: $black;
+  }
+
+  .objectiveData{
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 15px;
+    color: rgba($text, 0.5);
+  }

@@ -1,0 +1,2031 @@
+@import "../../../styles/variable.scss";
+@import "../../../styles/mixin.scss";
+// @import 'react-input-range/lib/css/index.css'
+// @import "@radix-ui/colors/black-alpha.css";
+// @import "@radix-ui/colors/green.css";
+// @import "@radix-ui/colors/mauve.css";
+// @import "@radix-ui/colors/violet.css";
+
+/* reset */
+// button,
+// fieldset,
+// input {
+//   all: unset;
+// }
+
+.score {
+  background-color: $primary;
+  color: $white;
+  font-size: 0.7rem;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 100%;
+  line-height: 30px;
+  margin-left: 10px;
+}
+
+// range scss start
+
+.rangeBox {
+  margin-bottom: 20px;
+
+  .rangeInput {
+    @include input;
+    padding: 0px;
+    width: 25px;
+    height: 25px;
+    text-align: center;
+    font-size: $inputTextSm;
+    margin: 0px 5px;
+  }
+
+  @media only screen and (min-device-width: 375px) and (max-device-width: 667px) and (-webkit-min-device-pixel-ratio: 2) and (orientation: portrait) {
+    margin-bottom: 20px;
+
+  }
+}
+
+.rangeBoxInput {
+  display: flex;
+  align-items: center;
+  width: 170px;
+
+  @media only screen and (min-device-width: 375px) and (max-device-width: 667px) and (-webkit-min-device-pixel-ratio: 2) and (orientation: portrait) {
+    width: 250px;
+  }
+
+  input[type="range"] {
+    opacity: 0;
+  }
+}
+
+// range scss end
+
+.sipText {
+  color: $primary;
+  border-radius: 30px;
+  background-color: rgba($lightBlue, 0.2);
+  padding: 2px 5px;
+  font-size: 0.5rem;
+  margin: 0 5px;
+  font-weight: 600;
+}
+
+.investedTextTarget {
+  font-family: $font-family-Regular;
+  color: $white;
+  font-size: 0.6rem;
+}
+
+.textRedSmall {
+  color: $primary;
+}
+
+.searchInputGroup {
+  position: relative;
+
+  input {
+    padding-right: 34px;
+    background-color: $input;
+    border-color: $inputBorder;
+    padding: 0.175rem 0.75rem;
+    color: $white;
+
+    &::placeholder {
+      color: rgba($white, 0.3);
+    }
+
+    &:focus {
+      background-color: rgba($white, 0.1);
+      border-color: rgba($white, 0.1);
+      color: $text;
+    }
+  }
+
+  svg {
+    position: absolute;
+    right: 8px;
+    top: 8px;
+
+    path {
+      fill: $placeHolderColor;
+    }
+  }
+}
+
+.goalTab {
+  border-radius: 0.2rem;
+  // background-image: linear-gradient(to right, #fcfaf5, #fcfaf5);
+  // background-color: $primary;
+  padding-bottom: 1.3rem;
+  min-height: 20rem;
+  max-height: auto;
+  text-align: start;
+
+  // height: 57%;
+  // margin-top: 1rem;
+  // box-shadow: rgba(50, 50, 93, 0.25) 0px 2px 5px -1px,
+  //   rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
+  h5 {
+    font-size: $buttonFont;
+  }
+
+  h4 {
+    font-size: $tabContentHead;
+    font-weight: 600;
+    padding-top: 20px;
+    // color: $black;
+    color: $white;
+  }
+
+  input:checked+.btn-light {
+    // background-color: rgba($lightBlue, 0.2) !important;
+    background-color: $tabBgActive;
+    border: 1px solid rgba($primary, 1);
+  }
+
+  input:checked+.btn-white {
+    // background-color: rgba($lightBlue, 0.2) !important;
+    background-color: $tabBgActive;
+    border: 1px solid rgba($primary, 1);
+    color: $tabText !important;
+  }
+
+  .btn-light {
+    color: $text !important;
+    font-size: small;
+    border: 1px solid rgba($cardBorder, 1);
+    font-weight: 200;
+    background-color: rgba($lightBlue, 0.2);
+
+    &:hover {
+      border: 1px solid $cardBorder;
+    }
+  }
+
+  .btn-white {
+    color: $text !important;
+    font-size: small;
+    // border: 1px solid rgba($grayBorderColor, 0.2);
+    border: 1px solid rgba($cardBorder, 1);
+    background-color: rgba($lightBlue, 0.2);
+
+    &:hover {
+      border: 1px solid $cardBorder;
+    }
+  }
+
+  .btn-tick {
+    padding: 0px !important;
+
+    margin: 0px !important;
+  }
+}
+
+.goalTabnew {
+  border-radius: 0.2rem;
+  background-image: linear-gradient(to right, #f02394, #fcfaf5);
+  padding-bottom: 1.3rem;
+  // height: 57%;
+  margin: 0rem 1rem;
+  box-shadow:
+    rgba(50, 50, 93, 0.25) 0px 2px 5px -1px,
+    rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
+}
+
+.goalTabModal {
+  overflow-y: auto;
+  max-height: 70vh;
+  padding: 20px 20px;
+}
+
+.newGoalHeading {
+  color: $primary;
+  font-size: 0.9rem;
+  // background-color: $lightBlue2;
+  background-color: #fff;
+  border-radius: $whiteboxRadius !important;
+  font-family: $font-family-Regular;
+  transition: all 0.2s ease-in-out;
+  padding: 10px 0px;
+}
+
+.newGoalHeadingnew {
+  color: $primary;
+  font-size: 0.9rem;
+  background-color: $lightBlue2 !important;
+  background-color: #fff;
+  border-radius: $whiteboxRadius !important;
+  font-family: $font-family-Regular;
+  transition: all 0.2s ease-in-out;
+  padding: 10px 0px;
+}
+
+.newGoalHeading:hover {
+  background-color: #f8f8f8;
+  border: 0px solid #f8f8f8;
+  color: #fff;
+}
+
+.newGoalHeading:hover .startButton {
+  color: #fff;
+  // transform: translateX(0.5rem);
+}
+
+.newGoalHeading:hover .startIcon {
+  color: #fff;
+}
+
+.newStartGoalHeading {
+  color: black;
+  font-size: 0.9rem;
+  background-color: #d96b6b;
+  border-radius: 5px;
+  font-family: $font-family-Regular;
+  transition: all 0.2s ease-in-out;
+  display: flex;
+  align-items: center;
+  padding: 5px 5px;
+}
+
+.newStartGoalHeading:hover {
+  // color: black;
+  color: #9dcffb;
+  font-size: 0.9rem;
+  background-color: $primary;
+  border-radius: 5px;
+  font-family: $font-family-Regular;
+}
+
+.newStartGoalHeading:hover .startButton {
+  color: #9dcffb;
+  transform: translateX(0.5rem);
+}
+
+.newStartGoalHeading:hover .startIcon {
+  color: #9dcffb;
+}
+
+.goal_Name {
+  // background-color: #d96b6b;
+  color: $black;
+  display: inline-block;
+  font-weight: 700;
+  font-size: $font-size;
+}
+
+.handshackIcon {
+  // width: 100%;
+  // height: 100%;
+  // border-radius: 50%;
+  padding: 5px;
+  // background-color: $lightBlue3;
+  // background-color: #FFF;
+  // box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  color: $red;
+  // margin: 5px 0px 0px 0px;
+  margin: 0px 10px 0px 0px;
+  width: 100% !important;
+  height: 75px !important;
+  // min-height: 100%;
+  object-fit: contain;
+}
+
+.handshackIcon2 {
+  // width: 100%;
+  // height: 100%;
+  border-radius: 50%;
+  padding: 3px;
+  background-color: $lightBlue3;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  color: $red;
+}
+
+.targetAmt {
+  font-family: $font-family-Regular;
+  color: $white;
+}
+
+.startButton {
+  color: $white;
+  background-color: $primary;
+  width: 35%;
+  border-radius: 20px;
+  padding: 5px 10px;
+  font-size: $buttonFont;
+  font-family: $font-family-Regular;
+  border: none;
+}
+
+.startIcon {
+  color: $lightBlue;
+  // color: #9dcffb;
+}
+
+.buttonGroup {
+  background-color: white;
+  z-index: 10;
+  margin-top: -20px;
+}
+
+.newGoalCard {
+  cursor: pointer;
+  box-shadow: rgba(0, 0, 0, 0.05) 0px 3px 8px;
+  border: none;
+  border-radius: $whiteboxRadius;
+
+  &:hover {
+    box-shadow: rgba(0, 0, 0, 0.05) 0px 3px 15px;
+  }
+}
+
+.ongoingGoalCard {
+  cursor: pointer;
+  box-shadow: rgba(0, 0, 0, 0.05) 0px 3px 8px;
+  border: none;
+  margin-bottom: 20px;
+  border-radius: $whiteboxRadius;
+  width: auto;
+  display: inline-block;
+  margin-top: 0px;
+  padding: 5px 15px;
+
+  &:hover {
+    box-shadow: rgba(0, 0, 0, 0.05) 0px 3px 15px;
+  }
+}
+
+.buttonArea {
+  margin-top: -20px;
+  position: relative;
+}
+
+.targetDiv {
+  padding: 5px 0px;
+  background-color: $LightRed;
+  border: none;
+  // box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px,
+  //   rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+  box-shadow:
+    rgba(0, 0, 0, 0.1) 0px 10px 15px -3px,
+    rgba(0, 0, 0, 0.05) 0px 4px 6px -2px;
+}
+
+.targetPrice {
+  font-family: $font-family-Regular;
+  color: $white;
+  font-size: 0.9rem;
+}
+
+.heading {
+  font-family: $font-family-Regular;
+  color: $primary;
+  font-size: 1.2rem;
+}
+
+.heading span {
+  text-shadow: 0px 4px 6px rgba(192, 8, 8, 0.3);
+}
+
+.bikeIcon {
+  width: 90%;
+  height: 95%;
+  border-radius: 5px 0px 50% 0px;
+  // border: 1px solid $lightBlue3;
+  padding: 10px;
+  // background-color: $lightBlue3;
+  background-color: $white;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+
+.newGoalBikeIcon {
+  width: 100%;
+  height: 100%;
+  border-radius: 5px 0px 50% 0px;
+  // border: 1px solid $lightBlue3;
+  padding: 10px;
+  // background-color: $lightBlue3;
+  background-color: $white;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+
+.cardHeader {
+  // background-color: $lightBlue2;
+  border-top-left-radius: 7px;
+  border-top-right-radius: 7px;
+  position: relative;
+  z-index: 1;
+}
+
+.cardHeaderongoing {
+  background-color: rgb(221, 221, 221);
+  // border-top-left-radius: 7px;
+  // border-top-right-radius: 7px;
+}
+
+.TabsRoot {
+  display: flex;
+  flex-direction: column;
+  // background-color: $backgroundColor;
+  // width: 10;
+  // box-shadow: 0 2px 10px var(--black-a4);
+}
+
+// .tabs {
+//   // margin-bottom: 30px;
+// }
+
+.grayText {
+  color: $placeHolderColor !important;
+}
+
+.TabsList {
+  flex-shrink: 0;
+  display: flex;
+  border: none;
+  font-family: inherit;
+  // background-color: rgba($tabbg, 0.05);
+  // height: 60px;
+  margin-top: 15px;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  line-height: 1;
+  border: none;
+  font-size: 1rem;
+  margin-left: 0px;
+  // font-weight: bold;
+  font-family: $font-family-Condensed;
+  // color: var(--mauve-11);
+  // user-select: none;
+}
+
+.cardTitle {
+  font-size: 1.2rem;
+  font-family: $font-family-Regular;
+  color: $black;
+  font-weight: 600;
+}
+
+.cardSubTitle {
+  font-size: $buttonFont;
+  font-family: $font-family-Regular;
+  color: $primary;
+}
+
+.tableText {
+  font-size: $buttonFont;
+  font-family: $font-family-Regular;
+  color: $black;
+  line-height: 1;
+}
+
+.tableTextBlue {
+  // font-size: $font-size;
+  font-size: $text-size;
+  font-family: $font-family-Regular;
+  color: $white;
+
+  &:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+  }
+
+  // img {
+  //   // border-radius: 100%;
+  //   // max-width: 50px !important;
+  //   // height: 50px !important;
+  // }
+}
+
+.banksLogo {
+  img {
+    @include bankLogo;
+  }
+}
+
+.banksLogo {
+  img {
+    // border-radius: 100%;
+    max-width: 40px !important;
+    height: 40px !important;
+    background-color: $text;
+    margin-top: 5px !important;
+  }
+}
+
+.broker {
+  path {
+    fill: gray !important;
+  }
+}
+
+.react-select {
+  background-color: $primary !important;
+}
+
+.smallTextTable {
+  font-size: $normalFont;
+  opacity: 0.5;
+}
+
+.selectText {
+  font-size: $selectFont;
+}
+
+.cardSubTitleblack {
+  font-size: $buttonFont;
+  font-family: $font-family-Regular;
+  color: black;
+  line-height: normal;
+}
+
+.imgCircle {
+  border: 3px solid $yellow;
+  border-radius: 100%;
+  padding: 15px;
+}
+
+.cardTotalAmount {
+  font-size: $buttonFont;
+}
+
+.cardSubTitlePipe {
+  color: $red;
+}
+
+.investedText {
+  font-size: 0.6rem;
+  font-family: $font-family-Regular;
+  color: $black;
+}
+
+.investedPrice {
+  font-family: $font-family-Regular;
+  color: $primary;
+  // font-size: 0.9rem;
+  font-size: 0.6rem;
+}
+
+.investerCard {
+  text-align: left;
+  padding: 5px 0px;
+  border: none;
+
+}
+
+.priceCard {
+  text-align: right;
+  padding: 5px 0px;
+  border: none;
+
+}
+
+.cardFooterText {
+  font-size: $buttonFont;
+  color: $primary;
+  font-family: $font-family-Regular;
+  position: relative;
+  cursor: pointer;
+}
+
+.cardFooterText::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  bottom: 0;
+  border-bottom: 1px solid $yellow;
+}
+
+.editIcon {
+  background-color: rgba($lightGray, 0.5);
+  border-radius: 25%;
+  padding: 5px;
+  cursor: pointer;
+  width: 30px;
+  height: 30px;
+
+  &:hover {
+    opacity: 0.8;
+  }
+
+  svg {
+    fill: red !important;
+  }
+}
+
+.TabsTrigger {
+  font-family: $font-family-Condensed;
+  color: $white;
+  border: none;
+  padding: 10px 40px;
+  // margin-right: 10px;
+  // background-color: white;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+  background-color: transparent;
+}
+
+.TabsTrigger[data-state="active"] {
+  // background-color: rgba($white, 1);
+  background-color: rgba($black, 1);
+  font-family: $font-family-Condensed;
+  // border-color:  rgba($tabtrigerbdrcolor, 0.5);
+  border: none;
+  border-width: 0px;
+  color: $primary;
+  font-weight: 400;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+
+  // box-shadow:
+  // rgba(60, 64, 67, 0.3) 0px 1px 2px 0px,
+  // rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+}
+
+.myRadio {
+  border-color: rgba(0, 0, 0, 0.2) !important;
+  font-size: 12px;
+  color: $black;
+  margin-top: 10px;
+}
+
+input:checked+.myRadio {
+  background-color: rgba(5, 68, 122, 0.05) !important;
+  border-color: $primary !important;
+  color: $primary !important;
+}
+
+.TabsContent {
+  //cursor: pointer;
+  flex-grow: 1;
+  // padding: 20px 20px;
+  outline: none;
+  // background-color: $white;
+  background-color: $black;
+  overflow-y: auto;
+  max-height: 60vh;
+  padding: 0px 20px;
+
+  // background-color: $white;
+  // box-shadow: 0px 0px 20px #eee;
+  label {
+    font-size: $tabContentHead;
+  }
+
+  @media only screen and (min-device-width: 375px) and (max-device-width: 667px) and (-webkit-min-device-pixel-ratio: 2) and (orientation: portrait) {
+    overflow-y: auto;
+    height: 100vh;
+
+  }
+}
+
+.TabsContentCreate {
+  //cursor: pointer;
+  flex-grow: 1;
+  // padding: 0 10px;
+  outline: none;
+}
+
+.targetAmountCart {
+  position: absolute;
+  right: 0%;
+  background-color: $LightRed;
+  box-shadow: 0 5px 5px -2px rgba(0, 0, 0, 0.3);
+}
+
+.bb {
+  border-bottom: 1px solid rgba($grayBorderColor, 0.2);
+}
+
+.bb5 {
+  border-bottom: 5px solid rgba($grayBorderColor, 0.2);
+}
+
+.Text {
+  margin-top: 0;
+  margin-bottom: 20px;
+  // color: var(--mauve-11);
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.checkboxGroup {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 5px 10px 5px 0px;
+
+  label {
+    cursor: pointer;
+    font-weight: 200;
+    color: $text;
+    opacity: 0.6;
+  }
+
+  input:checked+label {
+    opacity: 1;
+  }
+}
+
+.expTblButtons {
+  // @include iconContBtn;
+  @include button1;
+  white-space: nowrap;
+  border-radius: 30px;
+}
+
+.loginButtonHeading {
+  color: $primary;
+}
+
+.exporeButtonHeading {
+  @include buttonHeading;
+  font-weight: 700;
+}
+
+.tableText {
+  @include buttonHeading;
+  color: $white;
+
+}
+
+.suggestedchartIcon {
+  color: $primary;
+  width: 30px;
+  height: 30px;
+}
+
+.loginIcon {
+  position: absolute;
+  right: 10%;
+  top: 25%;
+  color: $yellow;
+}
+
+.dialogIcon {
+  @include icon;
+}
+
+.backBtnIcon {
+  color: $primary;
+  width: 20px;
+  height: 20px;
+}
+
+.displayOptionsinScroll {
+  font-size: $normalFont;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+  overflow-y: auto;
+  max-height: 125px;
+  height: 125px;
+  overflow-x: hidden;
+  box-sizing: border-box;
+  position: relative;
+}
+
+.displayOptionsinScroll::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.displayOptionsinScroll::-webkit-scrollbar-track {
+  background-color: #0f4053;
+  border-radius: 1rem !important;
+}
+
+.displayOptionsinScroll::-webkit-scrollbar-thumb {
+  background: #067593;
+  border-radius: 1rem;
+}
+
+.displayOptionsinScroll::-webkit-scrollbar-thumb:hover {
+  background: #067593;
+}
+
+.tableHeadingBorder {
+  border-bottom: solid 2px #ffffff;
+}
+
+.tableHeadingRight {
+  border-right: solid 2px #ffffff;
+}
+
+.tableHeadingLeft {
+  border-left: solid 2px #ffffff;
+}
+
+.displayOptionsinScrollLastCol {
+  font-size: $normalFont;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+  overflow: hidden;
+  overflow-y: scroll;
+  height: 108px;
+}
+
+.displayOptionsinWithoutScroll {
+  font-size: $normalFont;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+  height: auto;
+}
+
+.textRedSmall {
+  // background-color: rgba($yellow, 0.1) !important;
+  // color: $yellow !important;
+  // background-color: rgba($color3, 1) !important;
+  background-color: rgba($text, 0.1) !important;
+  color: $white !important;
+  padding: 5px 20px;
+  border-radius: 15px;
+}
+
+.columnBox {
+  background-color: rgba($lightBlue, 0.1) !important;
+  // color: $yellow !important;
+  padding: 5px 10px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  .title {
+    color: $black !important;
+    font-size: $normalFont;
+    font-family: $font-family-Condensed;
+  }
+
+  svg {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+.columnButton {
+  background-color: transparent !important;
+  color: $primary !important;
+  display: inline-flex;
+  justify-content: center;
+  // padding: 5px 20px;
+  // border-radius: 15px;
+}
+
+.iconColorGreen {
+  color: $iconGreen;
+  @include checkboxGreen;
+  margin-right: 5px;
+}
+
+.iconColorGray {
+  color: $iconGray;
+  @include checkboxGray;
+  margin-right: 5px;
+}
+
+.cardLabel {
+  @include cardLabel;
+  margin-right: 10px;
+}
+
+.chartTabLight {
+  @include text-color(light);
+  //color: rgba($lightGray, 0.5);
+  cursor: pointer;
+  width: 25px;
+  height: 25px;
+  border-radius: 0.5rem;
+}
+
+.chartTabDark {
+  @include text-color(dark);
+  width: 25px;
+  height: 25px;
+  border-radius: 0.5rem;
+}
+
+.seperatorColor {
+  color: #5d5d5d;
+}
+
+.filterButton {
+  @include button1;
+  padding: 0px 3px !important;
+  min-width: 32px !important;
+
+  svg {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+.returnValue {
+  text-align: end;
+}
+
+.returnValue::before {
+  content: '';
+  display: inline-block;
+  margin-right: 5px;
+}
+
+.greenDot::before {
+  background-color: #00BE57;
+  width: 8px;
+  height: 20px;
+}
+
+.limeDot::before {
+  background-color: #99E63E;
+  width: 8px;
+  height: 16px;
+}
+
+.orengeDot::before {
+  background-color: #FF9433;
+  width: 8px;
+  height: 8px;
+}
+
+.redDot::before {
+  background-color: #FF4D4D;
+  width: 8px;
+  height: 4px;
+}
+
+.yelllowDot::before {
+  background-color: #FFD918;
+  width: 8px;
+  height: 12px;
+}
+
+.darkGreenDot::before {
+  background-color: #146809;
+}
+
+.worstBestBox {
+  // background-color: rgba(32, 32, 32, 0.02);
+  border-radius: 10px;
+  border: solid 1px #ffffff;
+  z-index: 0;
+  box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.1) inset;
+  padding: 5px 5px;
+
+  p {
+    font-size: $normalFont;
+    margin: 0;
+    color: $white;
+    margin: 0 5px;
+  }
+}
+
+.fundText {
+  font-size: $normalFont;
+  //margin: 0;
+  color: $white;
+  //margin: 0 5px;
+  border: none;
+  vertical-align: middle;
+}
+
+.noteText {
+  color: $white;
+  border: none;
+  vertical-align: middle;
+  font-size: 0.6rem;
+}
+
+.filterText {
+  // background-color: rgba(32, 32, 32, 0.02);
+  border-radius: 10px;
+  z-index: 0;
+  box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.1) inset;
+  padding: 5px 10px;
+  overflow: hidden;
+
+  p {
+    font-size: $normalFont;
+    font-weight: 600;
+    margin: 0;
+    color: $white;
+    margin: 0 5px;
+  }
+}
+
+.subHeading {
+  font-size: $normalFont;
+  font-weight: 600;
+  margin: 0;
+  color: $white;
+  margin: 0 5px;
+}
+
+
+
+.menuButton {
+  // background-color: rgba($lightBlue, 0.1) !important;
+  @include button1;
+  border: none;
+  cursor: pointer;
+  // font-size: 1rem;
+  // color: $primary !important;
+  border-radius: $raddiExplore !important;
+  // border: 1px solid $primary !important;
+}
+
+.showingBox {
+  z-index: 0;
+  // box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.1) inset;
+  padding: 10px;
+
+  p {
+    @include smallText;
+  }
+}
+
+.suggestedchartIcon {
+  color: $primary;
+  width: 30px;
+  height: 30px;
+}
+
+// .backBtnIcon{
+//     background-color:  rgba($yellow, 0.2) !important;
+//     color: $yellow !important;
+//   }
+.suggestedHeading {
+  color: $yellow;
+}
+
+.exploreIconBox {
+  // background-color: rgb(255, 255, 255);
+  //border-radius: 100%;
+  // position: relative;
+  padding: 0px;
+  // width: 100%;
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.insideCardSection {
+  //flex: 0 0 200px;
+  //padding: 20px;
+  border-radius: $radiusLg;
+  text-align: center;
+  //background-color: $cardBg;
+  background-color: rgba($black, 0.2);
+  overflow: hidden;
+  height: 100%;
+}
+
+.star {
+  svg {
+    // color: $greenColor;
+    @include svg16;
+    fill: $greenColor;
+  }
+}
+
+.starRed {
+  svg {
+    @include svg16;
+    fill: $red;
+  }
+}
+
+.starBrown {
+  svg {
+    @include svg16;
+    fill: $brown;
+  }
+}
+
+.starYellow {
+  svg {
+    @include svg16;
+    fill: $yellowBright;
+  }
+}
+
+.starLime {
+  svg {
+    @include svg16;
+    fill: $lime;
+  }
+}
+
+
+.textRequiredAmount {
+  border-radius: 10px;
+  background-color: #f9e6e6;
+  font-size: $buttonFont;
+  color: $primary;
+  font-family: $font-family-Regular;
+}
+
+.textRequiredAmountRed {
+  border-radius: 30px;
+  background-color: #f9e6e6;
+  font-size: $buttonFont;
+  color: red;
+  font-family: $font-family-Regular;
+  padding: 5px;
+}
+
+.note {
+  font-size: $buttonFont;
+  color: rgb(163, 163, 163);
+  font-family: $font-family-Regular;
+}
+
+.suggestedInvestmentBox {
+  // background-color: $lightGray;
+  border: 1px solid rgba($grayBorderColor, 0.6) !important;
+  border-radius: 0.375rem;
+  // padding: 5px;
+  // background-color: $lightGray;
+}
+
+.exploreBox {
+  .tableResponsive {
+    background-color: $tableBg;
+    // border: 1px solid rgba($grayBorderColor, 0.6) !important;
+    // border-radius: 0.375rem;
+    overflow-y: auto;
+    overflow-x: auto;
+    border-radius: 20px;
+    padding: 0px;
+    display: block;
+    max-width: 100%;
+
+    @media only screen and (min-width: 767px) {
+      white-space: nowrap;
+      height: calc(100vh - 150px);
+    }
+
+    height: calc(100vh - 180px);
+    // height: 280px;
+
+    &::-webkit-scrollbar {
+      width: 8px;
+      height: 15px;
+
+    }
+
+    &::-webkit-scrollbar-track {
+      //background: #f1f1f1 !important;
+      background-color: #0f4053;
+      border-radius: 1rem !important;
+    }
+
+    &::-webkit-scrollbar-thumb {
+      //background: rgba($primary, 0.5) !important;
+      background: #067593;
+      border-radius: 1rem;
+    }
+
+    &::-webkit-scrollbar-thumb:hover {
+      //background: $primary !important;
+      background: #067593;
+    }
+
+
+
+    thead {
+      position: sticky;
+      top: 0px;
+      // background-color: rgba(255,255,255,0.85);
+      background-color: $tableHead;
+      z-index: 2;
+      backdrop-filter: blur(8px);
+
+      .threeSideBorder {
+        box-shadow: 1px -1px 0px inset rgba($tableBorder, 0.5);
+      }
+
+      .rowBorderBottom {
+        box-shadow: 0px 5px 0px rgba($tableBorder, 0.5);
+      }
+    }
+  }
+}
+
+.stickyHeader {
+  position: sticky;
+  top: 0;
+  left: 0;
+  z-index: 2;
+  background-color: $cardBg;
+
+  @media only screen and (max-width: 767px) {
+    max-width: 200px;
+    width: 200px;
+    min-width: 200px;
+  }
+}
+
+/* Make first column sticky */
+.stickyCell {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  background-color: $cardBg;
+
+  @media only screen and (max-width: 767px) {
+    max-width: 200px;
+    width: 200px;
+    min-width: 200px;
+  }
+}
+
+.borderBottom {
+  border-bottom: 1px solid rgba($grayBorderColor, 0.6) !important;
+}
+
+.hrTag {
+  color: $LightRed;
+}
+
+.customPagination .ant-pagination-item {
+  background: rgba(50, 50, 50, 0);
+  color: #ffffff;
+  border: 1px solid #ffffff;
+}
+
+.customPagination .ant-pagination-item-active {
+  background: #464646;
+}
+
+.customPagination .ant-pagination-item:hover {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.customPagination .ant-pagination-disabled {
+  color: #ffffff;
+}
+
+
+
+
+.headingText {
+  color: $red;
+  font-size: 1rem;
+  font-family: $font-family-Condensed;
+  position: relative;
+}
+
+.forgotPasswordButton {
+  font-family: $font-family-Condensed;
+  font-size: 1rem;
+  color: $red;
+  // font-weight: 600;
+  font-weight: 400;
+  // color: #fff;
+  padding-bottom: 1px;
+  position: relative;
+}
+
+.dialogHeading {
+  font-family: $font-family-Condensed;
+  font-size: 1.5rem;
+  color: $red;
+  // font-weight: 600;
+  font-weight: 400;
+  // color: #fff;
+  padding-bottom: 1px;
+}
+
+.forgotPasswordButton::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  // height: 1px;
+  bottom: 0;
+  // left: 25%;
+  border-bottom: 1px solid $yellow;
+}
+
+.goalCardHeading {
+  font-family: $font-family-Condensed;
+  font-size: 1rem;
+  font-weight: 400;
+  // color: #fff;
+  padding-bottom: 1px;
+  position: relative;
+}
+
+.goalCardHeading::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  bottom: 0;
+  border-bottom: 1px solid $yellow;
+}
+
+.label {
+  color: $primary;
+  font-size: $buttonFont;
+  font-family: $font-family-Regular;
+}
+
+.labelBlue {
+  color: $primary;
+  font-size: 0.9rem;
+  font-family: $font-family-Regular;
+  line-height: 1.2;
+}
+
+.labelBlack {
+  color: $black;
+  font-size: $buttonFont;
+  font-family: $font-family-Regular;
+  line-height: 1.2;
+}
+
+.radioGroupColor input[type="radio"]:checked {
+  background-color: $primary;
+  padding: 4px;
+  border: 2px solid $primary;
+}
+
+.radioGroupColor {
+  border: 1px solid $primary !important;
+  border-radius: 0.375rem;
+  padding: 5px;
+}
+
+.radioGroupColorGrayWhiteBg {
+  border: 1px solid rgba($grayBorderColor, 0.4) !important;
+  border-radius: 0.375rem;
+  padding: 5px;
+}
+
+.radioGroupColorGray {
+  border: 1px solid $grayBorderColor !important;
+  border-radius: 0.375rem;
+  padding: 5px;
+}
+
+.backButton {
+  background-color: rgba($white, 0.2) !important;
+  color: $yellow !important;
+}
+
+.radioGroupColorGrayBg {
+  border: 1px solid $primary !important;
+  background-color: rgba($lightGray, 0.4);
+  border-radius: 0.375rem;
+  padding: 5px;
+}
+
+.radioGroupColorBgGray {
+  border: 1px solid rgba($grayBorderColor, 0.2) !important;
+  border-radius: 0.375rem;
+  padding: 5px;
+  background-color: $lightGray;
+}
+
+.radioGroupColorWhite {
+  border: 1px solid $lightGray !important;
+  border-radius: 0.375rem;
+  padding: 5px;
+}
+
+.radioGroupColorSelected {
+  border: 1px solid $primary !important;
+  border-radius: 0.375rem;
+  padding: 5px;
+  background-color: $lightGray;
+}
+
+.errorSpan {
+  color: red;
+  font-size: $buttonFont;
+}
+
+.inputGroup {
+  background-color: $primary;
+  color: $white;
+  border: 1px solid $white;
+  font-size: $buttonFont;
+}
+
+.ValueContainer {
+  background-color: purple;
+}
+
+.selectBg {
+  background-color: purple;
+}
+
+.inputGroupLumpsum {
+  background-color: $labelInput;
+  color: $primary;
+  border: 1px solid $white;
+  font-size: $buttonFont;
+}
+
+.form-select-dialog {
+  background-color: $primary !important;
+  padding: 10px 5px;
+  color: $white;
+  border-top-right-radius: 0.375rem;
+  border-bottom-right-radius: 0.375rem;
+  border: 1px solid #ffffff;
+}
+
+.inputFieldyear {
+  margin-left: -1px;
+  border-top-left-radius: 0.375rem;
+  border-bottom-left-radius: 0.375rem;
+  background-color: #f3f6f8 !important;
+  color: #202020;
+  border: 1px solid #ffffff;
+  outline: none;
+  font-size: 0.9rem;
+}
+
+.inputField {
+  @include input;
+}
+
+.starText {
+  font-size: 0.8rem;
+  margin-right: 5px;
+  // color: $black;
+  color: $white;
+}
+
+.starBox {
+  background-color: $starBoxYellow;
+  border-radius: $box-radius;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(210, 210, 210, 1);
+  color: $white;
+  font-size: 0.85rem;
+  padding: 2px 5px;
+}
+
+.inputField:focus {
+  @include inputFocus;
+}
+
+.inputField::placeholder {
+  @include inputPlaceholder;
+}
+
+.LumpsumCheckbox {
+  color: $primary;
+  cursor: pointer;
+}
+
+
+
+.dropdownSelect {
+  background-color: $input;
+
+  // border: 1px solid $inputBorder;
+  >div {
+    background-color: $input;
+    border-color: $inputBorder;
+
+    >div {
+      color: $text !important;
+      margin-left: 0px;
+
+      >div {
+        color: $text !important;
+        margin-left: 0px !important; //for #react-select-ID-placeholder
+      }
+    }
+  }
+
+  >div+div {
+    background-color: #414141;
+  }
+}
+
+.dropdown {
+  @include dropdown;
+
+  option {
+    @include dropdownOption;
+  }
+}
+
+.Fieldset {
+  margin-bottom: 15px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.Label {
+  font-size: 13px;
+  line-height: 1;
+  margin-bottom: 10px;
+  // color: var(--violet-12);
+  display: block;
+  font-family: $font-family-Light;
+}
+
+.noDataDiv {
+  position: relative;
+  height: 50vh;
+}
+
+.noData {
+  // position: absolute;
+  // top: 50%;
+  // left: 45%;
+  font-size: 1rem;
+  font-family: $font-family-Regular;
+  text-align: center;
+  color: white;
+  border: none;
+}
+
+.Input {
+  flex: 1 0 auto;
+  border-radius: 4px;
+  padding: 0 10px;
+  font-size: 15px;
+  line-height: 1;
+  // color: var(--violet-11);
+  // box-shadow: 0 0 0 1px var(--violet-7);
+  height: 35px;
+}
+
+// .Input:focus {
+//   box-shadow: 0 0 0 2px var(--violet-8);
+// }
+
+.Button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  padding: 0 15px;
+  font-size: 15px;
+  line-height: 1;
+  font-weight: 500;
+  height: 35px;
+}
+
+// .Button.green {
+//   background-color: var(--green-4);
+//   color: var(--green-11);
+// }
+// .Button.green:hover {
+//   background-color: var(--green-5);
+// }
+// .Button.green:focus {
+//   box-shadow: 0 0 0 2px var(--green-7);
+// }
+
+// .modalHeader {
+//   // background-color: $lightGray;
+//   border-radius: 15px 15px 0 0;
+//   padding: 10px 0px 30px 0px;
+// }
+
+.modalBody {
+  margin-top: -20px;
+  background-color: $white;
+  border-radius: $whiteboxRadius;
+}
+
+.modalHeader {
+  @include modalHeader;
+}
+
+.modalContent {
+  @include modalContent;
+}
+
+.modalFooter {
+  @include modalFooter;
+}
+
+.Title {
+  color: $primary;
+  font-family: $font-family-Condensed;
+  // font-size: 1.3rem;
+  // background-color: #eee;
+  // padding-top: 1rem;
+  // margin-top: -1rem;
+  // padding-bottom: 100px;
+}
+
+// .tabs {
+//   // background-color: white;
+// }
+
+.goalpalnningBackgroung {
+  background-color: #eee;
+}
+
+.circle-wrap {
+  margin: 150px auto;
+  width: 150px;
+  height: 150px;
+  background: #fefcff;
+  border-radius: 50%;
+  border: 1px solid #cdcbd0;
+}
+
+.circle-wrap .circle .mask,
+.circle-wrap .circle .fill {
+  width: 150px;
+  height: 150px;
+  position: absolute;
+  border-radius: 50%;
+}
+
+.circle-wrap .circle .mask {
+  clip: rect(0px, 150px, 150px, 75px);
+}
+
+.circle-wrap .inside-circle {
+  width: 122px;
+  height: 122px;
+  border-radius: 50%;
+  background: #d2eaf1;
+  line-height: 120px;
+  text-align: center;
+  margin-top: 14px;
+  margin-left: 14px;
+  color: #1e51dc;
+  position: absolute;
+  z-index: 100;
+  font-weight: 700;
+  font-size: 2em;
+}
+
+/* color animation */
+
+/* 3rd progress bar */
+.mask .fill {
+  clip: rect(0px, 75px, 150px, 0px);
+  background-color: #227ded;
+}
+
+.mask.full,
+.circle .fill {
+  animation: fill ease-in-out 3s;
+  transform: rotate(135deg);
+}
+
+@keyframes fill {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(135deg);
+  }
+}
+
+.goalProgessTitle {
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-decoration: underline;
+  // background-color: $primary;
+  color: $primary;
+}
+
+.mydiv {
+  width: 500px;
+  height: 500px;
+  // background-color: #202020;
+  background-color: rgba(32, 32, 32, 0.02);
+  border-radius: 100%;
+  margin-top: -400px;
+  position: absolute;
+  //  opacity: 0.02;
+  z-index: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.1) inset;
+}
+
+// table rounded css
+
+.border-none {
+  width: 100%;
+  text-align: center;
+}
+
+.border-none tr td {
+  padding: 5px 10px;
+  border-bottom: 1px solid rgba($tableBorder, 0.5) !important;
+}
+
+.border-noneForNoData tr td {
+  padding: 5px 10px;
+  border-bottom: none !important;
+}
+
+.border-none tr th {
+  @include tableHead;
+  color: $white;
+  padding: 10px 10px;
+
+  &.stickyHeader:first-child {
+    z-index: 9;
+  }
+
+  svg {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+.border-none thead tr td {
+  padding: 10px 10px;
+
+  svg {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+.border-none th tr td {
+  padding: 5px 10px;
+  font-size: 0.5rem;
+}
+
+.border-none {
+  border-collapse: collapse;
+  border: none !important;
+}
+
+svg.sortingUp,
+svg.sortingDown {
+  margin: -5px 0px;
+}
+
+.sortingUp .sortingUp {
+  color: $primary
+}
+
+.sortingDown .sortingDown {
+  color: $primary
+}
+
+// .border-none td + td { border-left:2px solid red; }
+
+// .border-none td {
+//   border: 0px solid rgba($grayBorderColor, 0.6) !important;
+
+// }
+// .border-none th td {
+//   border-left: 20px solid purple;
+// }
+// .border-none td:nth-of-type(2){
+//   border-left: 20px solid purple;
+// }
+// .border-none tr:not(:first-child) {
+//   border-bottom: 1px solid #000;
+// }
+// .border-none tr > td {
+//   border-bottom: 10px solid #04d8a3;
+// }
+// .border-none tr:first-child {
+//   border-bottom: 10px solid #000;
+// }
+// .border-none tr th{
+//     border-bottom: 5px solid rgba($grayBorderColor, 0.6) !important;
+//     border: none;
+// }
+// .border-none tr th:last-child {
+//     border-bottom: 0px solid rgba($grayBorderColor, 0.6) !important;
+//   }
+// .border-none tr:last-child th:last-of-type {
+//     border-bottom: 1px solid rgba($grayBorderColor, 1) !important;
+//   }
+
+// .border-none tr:first-child th {
+//   border-top: none !important;
+// }
+// .border-none tr:first-child td {
+//   border-top: none !important;
+// }
+
+// .border-none tr:last-child td {
+//   border-bottom: none !important;
+// }
+
+// .border-none tr td:first-child {
+//   border-left: none !important;
+// }
+// .border-none tr th:first-child {
+//   border-left: none !important;
+// }
+
+// .border-none tr th:last-child {
+//   border-right: none !important;
+// }
+// .border-none tr td:last-child {
+//   border-right: none !important;
+// }
+
+// .border-none .rowBorderBottom {
+//   border-bottom: 5px solid rgba($tableBorder, 1) !important;
+// }
+
+.border-none .rowBorderBottomSub {
+  border-bottom: 1px solid rgba($tableBorder, 1) !important;
+}
+
+// .border-none tr:not(:first-child) td:not(:last-child) {
+//   // border-bottom: 1px solid rgba($tableBorder, 1) !important;
+// }
+
+.border-none .threeSideBorder {
+  // border: 1px solid rgba($tableBorder, 1) !important;
+  box-shadow: 1px 0px 0px inset rgba($tableBorder, 1);
+  // border-top: none;
+}
+
+.border-none .leftSideBorder {
+  // border-left: 1px solid rgba($tableBorder, 1) !important;
+  box-shadow: 1px 0px 0px inset rgba($tableBorder, 0.5);
+}
+
+// .border-none tr{
+//   border-bottom: 5px solid rgba($tableBorder, 1) !important;
+// }
+// .border-none tr:last-child{
+//   border-bottom: 0px solid rgba($grayBorderColor, 0.6) !important;
+// }
+// .border-none tr:not(:first-child) td:not(:last-child) {
+//   background: #d00f0f;
+//   border-bottom: 0px
+// }
+.Title {
+  color: $primary;
+  font-family: $font-family-Condensed;
+  font-size: 1.3rem;
+  // background-color: #eee;
+  // padding-top: 1rem;
+  // margin-top: -1rem;
+  // padding-bottom: 100px;
+}
+
+.mainCardContainer {
+  @include Card;
+  background-color: transparent;
+  border: none;
+  overflow: visible;
+}
+
+.mainCard {
+  @include Card;
+}
+
+.mainCardFilter {
+  @include Card2;
+  background-color: $cardBg;
+  padding: 0px 10px;
+  overflow-y: hidden !important;
+}
+
+
+
+.mainCardTab {
+  @include tabCard;
+  border-top: 1px solid rgba($grayBorderColor, 0.2);
+}
+
+.filterCardTab {
+  @include filterTabCard;
+  // border-top: 1px solid rgba($grayBorderColor, 0.2);
+  border-top: 5px solid $cardBorder;
+  border: 2px solid $cardBorder;
+  margin-top: -5px;
+  position: absolute;
+  width: 100%;
+  z-index: 2;
+
+  @media only screen and (min-device-width: 375px) and (max-device-width: 667px) and (-webkit-min-device-pixel-ratio: 2) and (orientation: portrait) {
+    position: fixed;
+    left: 0px;
+    top: 0px;
+    height: 0px;
+    width: 100%;
+    height: 100vh;
+    z-index: 999;
+  }
+}
+
+.travelTitle {
+  font-weight: 700;
+  font-size: 2rem;
+  color: $black;
+}
+
+.targetTitle {
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: $black;
+}
+
+.dialogButtons {
+  @include buttonBlue;
+}
+
+// prgressbar css
+.progressBar {
+  width: 100%;
+  height: 5px;
+  background-color: rgba($text, 0.3);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress {
+  height: 100%;
+  background-color: rgba($primary, 1);
+  /* Green color */
+  transition: width 0.3s ease-in-out;
+}
+
+
+/* Custom Range Slider */
+.cusRangeSlider {
+  // background: url("data:image/svg+xml,%3Csvg width='30' height='30' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23555' fill-rule='evenodd'%3E%3Cpath d='M0 40L40 0H20L0 20M40 40V20L20 40'/%3E%3C/g%3E%3C/svg%3E")
+  //   #333;
+  background-color: rgba($text, 0.3);
+  height: 5px;
+
+  div[role="slider"] {
+    background-color: $primary !important;
+    width: 20px !important;
+    height: 20px !important;
+  }
+
+  div {
+    height: 5px;
+    background-color: $primary !important;
+  }
+
+  input[type="range"] {
+    opacity: 0;
+  }
+}
+
+.subcategorybadge {
+  border-radius: 10px;
+  font-size: 0.7rem;
+  background-color: rgba($primary, 0.2);
+  padding: 1px 5px;
+  margin-left: 1px;
+}
+
+.categorybadge {
+  border-radius: 10px;
+  font-size: 0.7rem;
+  background-color: rgba($primary, 0.5);
+  padding: 1px 5px;
+  margin-left: 1px;
+}
+
+/* Scoped to .my-datepicker-container */
+.myDatepickerContainer input[type="date"] {
+  color: white;
+  /* Text color inside the date picker */
+  background-color: transparent;
+  /* Transparent background */
+}
+
+/* Webkit-based browsers like Chrome/Safari */
+.myDatepickerContainer input[type="date"]::-webkit-calendar-picker-indicator {
+  color: white;
+  /* Icon color (for some browsers like Chrome) */
+}
+
+
+@media (min-width: 992px) {
+  .right-section {
+    margin: 0;
+    padding: 0;
+    align-items: flex-start !important;
+    /* Adjust alignment as needed */
+    justify-content: flex-start !important;
+    /* Adjust alignment as needed */
+  }
+}

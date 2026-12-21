@@ -1,0 +1,8 @@
+.ant-table-body {
+    overflow-y: auto !important;
+}
+
+.ant-table-column-title {
+    font-family: 'IntertightMedium';
+    /* font-weight: normal; */
+}

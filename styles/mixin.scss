@@ -1,0 +1,502 @@
+@import "./variable.scss";
+
+@mixin tableHead {
+   padding: 5px 10px;
+   font-size: $tableHeadFont;
+   font-weight: 600;
+}
+
+@mixin checkboxGreen {
+   width: 20px;
+   height: 20px;
+   color: $iconGreen;
+   border-radius: 100%;
+}
+
+@mixin checkboxGray {
+   width: 20px;
+   height: 20px;
+   //  background-color: rgba($iconGray, 0.1);
+   border-radius: 100%;
+}
+
+@mixin tabBox {
+   border: none;
+   padding: 10px 40px;
+   border-top-left-radius: 10px;
+   border-top-right-radius: 10px;
+   background-color: transparent;
+   font-weight: 400;
+}
+
+@mixin width {
+   width: auto !important;
+}
+
+@mixin inputBox {
+   background-color: $white !important;
+   font-family: $font-family-Regular;
+   color: $black;
+   border: 1px solid rgba($grayBorderColor, 0.6) !important;
+   outline: none;
+   font-size: $inputText;
+}
+
+@mixin mainFrame {
+   box-shadow: rgba(0, 0, 0, 0.05) 0px 3px 8px;
+   background-color: $mainFrameBg;
+   border-radius: $radiusLg !important;
+   font-family: $font-family-Regular;
+   transition: all 0.2s ease-in-out;
+   min-height: calc(100% - 80px);
+   padding: 10px;
+   margin: 0px 20px 20px 20px;
+
+   @media only screen and (min-device-width: 375px) and (max-device-width: 667px) and (-webkit-min-device-pixel-ratio: 2) and (orientation: portrait) {
+      padding: 0px;
+      margin: 0px 0px 0px 0px;
+   }
+}
+
+@mixin toolCard {
+   font-family: $font-family-Regular;
+   transition: all 0.2s ease-in-out;
+}
+
+@mixin cardTitle {
+   color: $text;
+   font-family: $font-family-Bold;
+   padding: 10px 20px;
+}
+
+@mixin cardLabel {
+   white-space: wrap;
+   text-align: right;
+   margin-right: 0px;
+   font-size: 0.8rem;
+   color: $text;
+   letter-spacing: 0.05rem;
+   font-family: $font-family-Regular;
+   text-wrap: wrap;
+}
+
+@mixin label {
+   white-space: wrap;
+   text-align: right;
+   margin-right: 0px;
+   font-size: 0.95rem;
+   color: $text;
+   letter-spacing: 0.05rem;
+   font-family: $font-family-Regular;
+   text-wrap: wrap;
+}
+
+@mixin Card {
+   box-shadow: rgba(0, 0, 0, 0.05) 0px 3px 8px;
+   background-color: $cardBg;
+   border-radius: $radiusLg !important;
+   font-family: $font-family-Regular;
+   transition: all 0.2s ease-in-out;
+   border: 1px solid $cardBorder;
+}
+
+@mixin Card2 {
+   box-shadow: rgba(0, 0, 0, 0.05) 0px 3px 8px;
+   //  background-color: #fff;
+   background-color: $cardBg2;
+   border-radius: $radiusLg !important;
+   font-family: $font-family-Regular;
+   transition: all 0.2s ease-in-out;
+   border: 1px solid $cardBorder;
+}
+
+@mixin mainCard {
+   // border: 1px solid $LightRed;
+   border: 1px solid $cardBorder;
+   // box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+   box-shadow: rgba(0, 0, 0, 0.05) 0px 3px 8px;
+   background-color: $cardBg;
+   border-radius: $radiusLg !important;
+   font-family: $font-family-Regular;
+   transition: all 0.2s ease-in-out;
+   padding: 0px 0px;
+   overflow: hidden;
+}
+
+@mixin cardHeader {
+   border-bottom: 1px solid $cardHeaderBorder;
+   font-family: $font-family;
+   color: $text;
+   background-color: transparent;
+   font-weight: bold;
+   font-size: 1rem;
+   padding: 1rem;
+   display: flex;
+   flex-wrap: wrap;
+   position: relative;
+}
+
+@mixin cardFooter {
+   border-top: 1px solid $cardHeaderBorder;
+   color: $text;
+   background-color: transparent;
+   font-weight: bold;
+   font-size: 1rem;
+   padding: 1rem;
+   display: flex;
+   flex-wrap: wrap;
+   position: relative;
+}
+
+@mixin tabCard {
+   box-shadow: rgba(0, 0, 0, 0.05) 0px 3px 8px;
+   font-family: $font-family-Regular;
+   transition: all 0.2s ease-in-out;
+   overflow: hidden;
+   border-bottom-left-radius: $raddiExplore;
+   border-bottom-right-radius: $raddiExplore;
+   background-color: rgba($white, 0.5) !important;
+}
+
+@mixin buttonBlue {
+   color: $white;
+   border-radius: $box-radius;
+   background: $primary;
+   border: none;
+   font-size: $font-size;
+}
+
+@mixin button1 {
+   // color: $white;
+   border-radius: $box-radius;
+   // background: linear-gradient(224.12deg, #FF974B -7.18%, #E54BBA 103.01%);
+   border: none;
+   font-size: $font-size;
+   min-height: 32px;
+   transition: all ease 0.4s;
+   background-color: $secondary !important;
+   color: #001F3D;
+}
+
+@mixin button2 {
+   color: $white;
+   border-radius: $box-radius;
+   background-color: hsl(190, 91%, 41%, 30%) !important;
+   border: none;
+   font-size: $font-size;
+   min-height: 32px;
+}
+
+@mixin noteBox {
+   font-size: $buttonFont;
+   color: $noteTextColor;
+   font-family: $font-family-Regular;
+}
+
+@mixin bankLogo {
+   //  border-radius: 100%;
+   max-width: 50px !important;
+   height: 50px !important;
+}
+
+@mixin titleText {
+   color: $text;
+   font-family: $font-family-Regular;
+   font-size: $font-size;
+}
+
+@mixin buttonHeading {
+   //  color: $color2;
+   color: $white;
+   font-size: $tableHeadFont;
+}
+
+@mixin portfolioMenubuttonHeading {
+   // color: $primary;
+   font-size: $tableHeadFont;
+}
+
+@mixin icon {
+   //  color: $color2;
+   color: $white;
+   width: 25px;
+   height: 25px;
+}
+
+@mixin iconBox {
+   border-radius: 100%;
+   padding: 0px;
+   width: 20px;
+   height: 20px;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+}
+
+@mixin iconContBtn {
+   color: $color2;
+   border-radius: 30px;
+   //  border: transparent;
+   //  background-color: $buttonColor;
+   border: 1px solid $color2;
+   background-color: transparent;
+   // padding: 1px 2px;
+   padding: 2px 5px 2px 2px;
+}
+
+@mixin leftBorder {
+   border-left: 1px solid rgba($tableBorder, 1) !important;
+}
+
+@mixin rightBorder {
+   border-right: 1px solid rgba($tableBorder, 1) !important;
+}
+
+@mixin bottomBorder {
+   border-right: 1px solid rgba($tableBorder, 1) !important;
+}
+
+@mixin smallText {
+   font-size: $normalFont;
+   margin: 0;
+   color: $white;
+   margin: 0 5px;
+}
+
+@mixin xsText {
+   font-size: $font-xs;
+   margin: 0;
+   color: $black;
+   margin: 0 5px;
+}
+
+@mixin svg16 {
+   width: 16px;
+   height: 16px;
+}
+
+@mixin borderBottom {
+   border-bottom: 1px solid rgba($grayBorderColor, 0.6) !important;
+}
+
+@mixin greenPill {
+   background-color: rgba($lightGreen, 0.1) !important;
+   color: $lightGreen !important;
+   border-radius: 15px;
+}
+
+@mixin blackPill {
+   background-color: rgba(rgba($white, 0.5), 0.1) !important;
+   color: $white !important;
+   border-radius: 15px;
+}
+
+//  @mixin pill-box( $round-box, $size ) {
+//    display: flex;
+//    justify-items: center;
+//    align-items: center;
+//    width: $size;
+//    font-size: $normalFont;
+//    height: $size;
+//    border-radius: $size / 3; 
+
+//    @if $round-box {       
+//        color: white;
+//        background-color: blue;
+//    }
+//   @else $round-box {       
+//       color: white;
+//       background-color: blue;
+//   }
+// }
+
+@mixin text-color($val) {
+   display: flex;
+   justify-items: center;
+   align-items: center;
+   width: 30px;
+   height: 30px;
+   font-size: $normalFont;
+   border-radius: $minRadi;
+
+   @if $val ==dark {
+      color: $text;
+      background-color: #09A9C8;
+   }
+
+   @else if $val ==light {
+      color: #001F3D;
+      background-color: #f8f9fa;
+   }
+
+   @else if $val ==danger {
+      color: red;
+   }
+
+   @else if $val ==success {
+      color: $greenColor;
+      background-color: rgba($greenColor, 0.1);
+   }
+
+   @else if $val ==bluebox {
+      color: green
+   }
+
+   // @else if $val ==newTabHColor {
+   //    color: $text;
+   //    // background-color: #6ffacc;
+   //    background-color: #09A9C8;
+   // }
+
+   // @else if $val ==newTabColor {
+   //    color: #001F3D;
+   //    background-color: #f8f9fa;
+   // }
+
+   @else {
+      color: black;
+   }
+
+
+}
+
+@mixin highLow {
+   padding: 2px 10px;
+   font-size: $normalFont !important;
+
+   p {
+      margin: 0;
+   }
+}
+
+@mixin filterTabCard {
+   // box-shadow: rgba(0, 0, 0, 0.05) 0px 3px 8px;
+   box-shadow: $shadow;
+   font-family: $font-family-Regular;
+   transition: all 0.2s ease-in-out;
+   overflow: hidden;
+   border-bottom-left-radius: $raddiExplore;
+   border-bottom-right-radius: $raddiExplore;
+   // background-color: #F9FAFB !important;
+   background-color: #114154 !important;
+}
+
+@mixin inputLabel {
+   color: $inputLabel;
+   // font-size: 0.9rem;
+   font-family: $font-family-Regular;
+   font-weight: 500;
+}
+
+@mixin input {
+   background-color: $input;
+   font-family: $font-family-Condensed;
+   color: $inputText;
+   border: 1px solid $inputBorder;
+   outline: none;
+   font-size: 0.9rem;
+
+   &:focus {
+      color: $inputText
+   }
+}
+
+@mixin inputFocus {
+   background-color: $white;
+   font-family: $font-family-Condensed;
+
+}
+
+@mixin inputDisable {
+   background-color: $disable !important;
+   font-family: $font-family-Condensed;
+   color: $black;
+}
+
+@mixin inputPlaceholder {
+   color: $placeHolderColor;
+   font-size: 0.9rem;
+   font-family: $font-family-Condensed;
+}
+
+@mixin dropdown {
+   background-color: $input;
+   box-shadow: 0 5px 5px -2px rgba(0, 0, 0, 0.2);
+   font-family: $font-family-Condensed;
+   color: $text;
+   border: 1px solid $inputBorder;
+   outline: none;
+   font-size: 0.9rem;
+   padding: 0.3rem 1rem;
+   border-radius: 6px;
+   --bs-form-select-bg-img: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' fill='%23ffffff'><polygon points='0,0 100,0 50,50'/></svg>") !important;
+   background-size: 12px;
+   background-position: 96% 0.75rem;
+   background-repeat: no-repeat;
+}
+
+
+@mixin dropdownOption {
+   color: $selectOption;
+}
+
+/*Modal Custom Color*/
+@mixin modalHeader {
+   font-family: $font-family-Condensed;
+   color: $text;
+   font-size: 1.2rem;
+   padding: 10px 20px;
+   border-bottom: 1px solid $modalBorder ;
+   background-color: $modalHeader;
+   border-radius: $radiusLg $radiusLg 0px 0px;
+   // margin: 2px 1px;
+   text-align: center;
+}
+
+@mixin modalContent {
+   padding: 20px;
+   max-height: calc(100vh - 250px);
+   overflow-y: auto;
+   background-color: $modalBg;
+}
+
+@mixin modalFooter {
+   font-family: $font-family-Regular;
+   padding: 10px 20px;
+   border-top: 1px solid $modalBorder ;
+   background-color: $modalFooter;
+   border-radius: 0px 0px $radiusLg $radiusLg;
+   margin: 1px 1px;
+}
+
+/*Alert Custom Color*/
+@mixin alertBox {
+   background: $cardBg;
+   border: 1px solid $cardBorder;
+   font-family: $font-family-Condensed;
+}
+
+@mixin alertTitle {
+   color: $text;
+}
+
+@mixin alertContainer {
+   color: $text !important;
+}
+
+@mixin confirmButton {
+   background-color: $primary !important;
+}
+
+@mixin schemeYear {
+   display: flex;
+   justify-items: center;
+   justify-content: center;
+   align-items: center;
+   width: 35px;
+   height: 35px;
+   font-size: 0.9rem;
+   border-radius: 0.625rem;
+   color: $text;
+   background-color: $secondary;
+}

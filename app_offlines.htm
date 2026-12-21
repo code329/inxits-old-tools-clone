@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site Under Maintenance</title>
+    <style>
+        /* Import Google Font - Inter for a modern look */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+        /* Basic inline CSS for a clean, centered look */
+        body {
+            font-family: 'Inter', Arial, sans-serif;
+            /* Modern font stack */
+            background-color: #020410;
+            /* Dark background color */
+            color: #e0e0e0;
+            /* Light text color for contrast */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            text-align: center;
+            padding: 20px;
+            box-sizing: border-box;
+            line-height: 1.6;
+            overflow: hidden;
+            /* Prevent scrollbars from background effects */
+            position: relative;
+            /* For background pseudo-elements */
+        }
+
+        /* FinTech-inspired background graphics - more visible */
+        body::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            /* Allows clicks to pass through */
+            z-index: -1;
+            /* Puts it behind content */
+            /* Repeating radial gradient for a grid of connecting dots/nodes */
+            background-image: repeating-radial-gradient(circle at center,
+                    rgba(9, 169, 200, 0.15) 0px,
+                    /* Core dot */
+                    rgba(9, 169, 200, 0.05) 2px,
+                    /* Fading edge */
+                    transparent 15px
+                    /* Gap between dots */
+                );
+            background-size: 80px 80px;
+            /* Density of the dots */
+            animation: moveGrid 80s linear infinite;
+            /* Slower, subtle movement for the grid */
+        }
+
+        body::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            /* Allows clicks to pass through */
+            z-index: -1;
+            /* Puts it behind content */
+            /* Repeating linear gradients for more prominent diagonal lines (data streams) */
+            background-image:
+                linear-gradient(45deg, rgba(9, 169, 200, 0.1) 1px, transparent 1%),
+                /* Sharper line */
+                linear-gradient(-45deg, rgba(9, 169, 200, 0.1) 1px, transparent 1%);
+            /* Sharper line */
+            background-size: 100px 100px;
+            /* Density of the lines */
+            animation: moveLines 50s linear infinite reverse;
+            /* Slower movement, reverse direction */
+        }
+
+        /* Keyframe animation for grid movement (dots) */
+        @keyframes moveGrid {
+            from {
+                background-position: 0% 0%;
+            }
+
+            to {
+                background-position: 80px 80px;
+                /* Move by the size of the pattern */
+            }
+        }
+
+        /* Keyframe animation for line movement (already present, adjusted time) */
+        @keyframes moveLines {
+            from {
+                background-position: 0% 0%;
+            }
+
+            to {
+                background-position: 100px 100px;
+                /* Move by the size of the pattern */
+            }
+        }
+
+        .offline-container {
+            background-color: #0f4053;
+            /* Container background color */
+            border-radius: 12px;
+            /* Slightly larger border-radius for softer look */
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+            /* Enhanced shadow for depth */
+            padding: 50px 30px;
+            /* More padding */
+            max-width: 550px;
+            /* Slightly wider container */
+            width: 100%;
+            color: #e0e0e0;
+            /* Text color for container content */
+            position: relative;
+            /* For potential future animations/elements */
+            overflow: hidden;
+            /* Ensures shadows/radii are contained */
+            z-index: 1;
+            /* Ensures container is above background graphics */
+            /* Graphics for the container background - grid + money icon */
+            background-image:
+                linear-gradient(90deg, rgba(9, 169, 200, 0.05) 1px, transparent 1px),
+                linear-gradient(rgba(9, 169, 200, 0.05) 1px, transparent 1px),
+                /* Money icon SVG embedded as a background image - URL encoded for reliability */
+                url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%2309a9c8' fill-opacity='0.1' d='M12 2c-5.52 0-10 4.48-10 10s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17.93c-2.4-.76-4.32-2.73-4.99-5.18h-2.11C6.27 15.65 8.78 19 12 19.93V17h1v2.93zm0-3.93v-2c-.9-.4-1.5-.9-1.5-1.5s.6-1.1 1.5-1.5V8c0-.9.6-1.5 1.5-1.5S15 7.1 15 8v2c.9.4 1.5.9 1.5 1.5s-.6 1.1-1.5 1.5v2c0 .9-.6 1.5-1.5 1.5S13 15.9 13 15zM12 4.07C9.6.76 7.68 2.73 7.01 5.18h2.11C9.73 4.35 12.22 1 15 1.07V4h-1V1.07zm1-1.93v2c-.9.4-1.5.9-1.5 1.5s.6 1.1 1.5 1.5V11c0 .9.6 1.5 1.5 1.5S15 11.9 15 11V9c.9-.4 1.5-.9 1.5-1.5S14.4 6.4 13.5 6V4c0-.9-.6-1.5-1.5-1.5S10.5 3.1 10.5 4zM12 20c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zM12 8c-.83 0-1.5-.67-1.5-1.5S11.17 5 12 5s1.5.67 1.5 1.5S12.83 8 12 8zM12 15c-.83 0-1.5-.67-1.5-1.5S11.17 12 12 12s1.5.67 1.5 1.5S12.83 15 12 15z'%3E%3C/path%3E%3C/svg%3E");
+            background-repeat: repeat, repeat, no-repeat;
+            /* Repeat grid, no-repeat money icon */
+            background-size: 20px 20px, 20px 20px, 120px 120px;
+            /* Grid size, Grid size, Icon size */
+            background-position: 0 0, 0 0, center center;
+            /* Grid position, Grid position, Icon centered */
+            animation: moveContainerGrid 30s linear infinite;
+            /* Slightly faster animation for container grid */
+            animation-delay: 0.5s;
+            /* Delay container animation slightly */
+            animation-fill-mode: forwards;
+            /* Keep final state of animation */
+        }
+
+        /* Keyframe animation for container grid movement */
+        @keyframes moveContainerGrid {
+            from {
+                background-position: 0 0, 0 0, center center;
+                /* Money icon position is fixed in its layer */
+            }
+
+            to {
+                background-position: 20px 20px, 20px 20px, center center;
+                /* Only grid moves, icon stays centered */
+            }
+        }
+
+        /* Fade-in and scale for the main container (keyframes still defined, but not applied here) */
+        @keyframes fadeInScale {
+            from {
+                opacity: 0;
+                transform: scale(0.95);
+            }
+
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        /* NEW: Logo placeholder styling */
+        .logo-placeholder {
+            margin-bottom: 25px;
+            /* Space below the logo */
+            /* You can add a min-height or padding here if your logo has specific dimensions */
+            /* For example, if it's an SVG and you want to ensure space: */
+            /* min-height: 80px; */
+            /* display: flex;
+            justify-content: center;
+            align-items: center; */
+            /* background-color: rgba(255, 255, 255, 0.05); /* Optional: subtle background for logo area */
+            /* border-radius: 4px; */
+        }
+
+        .logo-placeholder img {
+            max-width: 180px;
+            /* Max width for your logo */
+            height: auto;
+            display: block;
+            /* Remove extra space below image */
+            margin: 0 auto;
+            /* Center the image */
+        }
+
+        h1 {
+            color: #09a9c8;
+            /* Accent heading color */
+            margin-bottom: 20px;
+            font-size: 2.5em;
+            /* Larger heading */
+            font-weight: 700;
+            /* Bolder for impact */
+            letter-spacing: -0.02em;
+            /* Tighter letter spacing for modern feel */
+            /* Gradient text effect for h1 */
+            background: linear-gradient(to right, #09a9c8, #60e7ff);
+            /* Gradient color for text */
+            -webkit-background-clip: text;
+            /* Clip background to text shape */
+            -webkit-text-fill-color: transparent;
+            /* Make text color transparent to show background */
+            background-clip: text;
+            /* Standard property */
+            /* text-fill-color: transparent; */
+            /* Standard property */
+        }
+
+        p {
+            margin-bottom: 15px;
+            /* More space between paragraphs */
+            font-size: 1.1em;
+            /* Slightly larger body text */
+            font-weight: 400;
+        }
+
+        .icon {
+            margin-bottom: 30px;
+            /* More space below icon */
+            animation: pulseIcon 2s infinite ease-in-out;
+            /* Subtle pulse animation for icon */
+        }
+
+        /* Maintenance/Gear icon (SVG embedded directly) */
+        .icon svg {
+            width: 90px;
+            /* Slightly larger icon */
+            height: 90px;
+            fill: #09a9c8;
+            /* Icon color */
+            animation: rotate 10s linear infinite;
+            /* Subtle rotation animation (chained) */
+        }
+
+        /* Small text for additional messages */
+        small {
+            color: #aaaaaa;
+            display: block;
+            /* Ensures it's on its own line */
+            margin-top: 25px;
+            /* Space above small text */
+            font-size: 0.9em;
+            font-weight: 400;
+        }
+
+        /* Keyframe animation for the rotating gear (already present) */
+        @keyframes rotate {
+            from {
+                transform: rotate(0deg);
+            }
+
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        /* Keyframe animation for icon pulse */
+        @keyframes pulseIcon {
+            0% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.05);
+                /* Slight enlargement */
+            }
+
+            100% {
+                transform: scale(1);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="offline-container">
+        <!-- NEW: Logo Placeholder -->
+        <div class="logo-placeholder">
+            <!-- Replace this div content with your actual logo, e.g.: -->
+            <!-- <img src="your-logo.png" alt="Your Company Logo"> -->
+            <!-- Or for an SVG logo: -->
+            <!-- <svg width="150" height="auto" viewBox="0 0 100 100" fill="#09a9c8">
+                <path d="M..."/>
+            </svg> -->
+            <img src="https://portal.inxits.com/logo.png" alt="inXits Logo" style="max-width: 180px; height: auto;">
+        </div>
+
+        <div class="icon">
+            <!-- Gear/Cog Icon SVG -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                <path
+                    d="M19.43 12.98c.04-.32.07-.64.07-.98s-.03-.66-.07-.98l2.11-1.65c.19-.15.24-.42.12-.64l-2-3.46c-.12-.22-.39-.3-.61-.22l-2.49 1c-.52-.4-1.07-.75-1.67-1.03L15 2h-4l-.46 2.02c-.6.28-1.15.63-1.67 1.03l-2.49-1c-.22-.09-.49 0-.61.22l-2 3.46c-.12.22-.07.49.12.64l2.11 1.65c-.04.32-.07.64-.07.98s.03.66.07.98l-2.11 1.65c-.19.15-.24.42-.12.64l2 3.46c.12.22.39.3.61.22l2.49-1c.52.4 1.07.75 1.67 1.03L9 22h4l.46-2.02c.6-.28 1.15-.63 1.67-1.03l2.49 1c.22.09.49 0 .61-.22l2-3.46c.12-.22.07-.49-.12-.64l-2.11-1.65zm-7.43 3.52c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5z" />
+            </svg>
+        </div>
+        <h1>Site Under Maintenance</h1>
+        <p>We are currently performing essential maintenance on our website.</p>
+        <p>We apologize for any inconvenience this may cause and appreciate your patience.</p>
+        <p>Please check back soon!</p>
+        <p>
+            <small>Our team is working to restore full functionality as quickly as possible.</small>
+        </p>
+    </div>
+</body>
+
+</html>

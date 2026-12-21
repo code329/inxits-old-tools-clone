@@ -1,0 +1,1855 @@
+@import "../../../styles/variable.scss";
+@import "../../../styles/mixin.scss";
+
+.TabsContent {
+  outline: none;
+}
+
+.heading {
+  font-family: $font-family-Regular;
+  color: $primary;
+  font-size: 1.2rem;
+}
+
+.heading span {
+  text-shadow: 0px 4px 6px rgba(192, 8, 8, 0.3);
+}
+
+.schemeCard {
+  @include Card;
+  // border: 1px solid white !important;
+  border: 1px solid rgba($text, 0.1);
+  background: transparent !important;
+  padding: 10px;
+  min-height: 415px;
+}
+
+.cardLabel {
+  @include cardLabel;
+  margin-right: 10px;
+}
+
+.expExitSplit {
+  font-size: 0.7rem;
+  color: $white;
+  margin-bottom: 10px;
+  border: 1px solid rgba($white, 0.5);
+  display: inline-flex;
+  border-radius: 5px;
+  padding: 2px 5px;
+  width: fit-content;
+  // white-space: nowrap;
+}
+
+.label {
+  @include cardLabel;
+  white-space: wrap;
+  margin-right: 5px;
+  color: $text !important;
+  letter-spacing: 0.05rem;
+  font-family: $font-family-Regular;
+}
+
+.dropdown {
+  @include dropdown;
+
+  option {
+    @include dropdownOption;
+  }
+}
+
+.dropdownButton {
+  display: flex;
+  justify-content: space-between;
+  /* Place content and arrow on opposite ends */
+  align-items: center;
+  /* Center vertically */
+  background-color: $lightBlue3 !important;
+  /* Other styling for the content */
+}
+
+.toolCard {
+  @include toolCard;
+  margin-bottom: 20px;
+}
+
+.mainCard {
+  @include Card;
+  margin-bottom: 20px;
+
+  // background-color: #1e243b !important;
+  &:focus {
+    outline: none;
+  }
+}
+
+.schemeRowSticky {
+  position: sticky;
+  z-index: 1;
+  top: 60px;
+  backdrop-filter: blur(8px);
+  background-color: rgba($mainFrameBg, 0.2);
+  padding-top: 10px;
+  padding-bottom: 0px;
+}
+
+.mycard {
+  background-color: $cardBg;
+  // background-color: #1e243b;
+  padding: 10px;
+  border-radius: $radiusLg;
+  height: 100%;
+  position: relative;
+
+  &.mycard1 {
+    background: $card1;
+  }
+
+  &.mycard2 {
+    background: $card2;
+  }
+
+  &.mycard3 {
+    background: $card3;
+  }
+
+  &.mycard4 {
+    background: $card4;
+  }
+
+  &.mycard5 {
+    background: $card5;
+  }
+
+  .value {
+    font-size: 1rem;
+  }
+}
+
+.stickyCard {
+  // position:sticky;
+  top: 90px; // or any distance like 10px
+  z-index: 0;
+}
+
+.clearScheme {
+  background-color: $white;
+  position: absolute;
+  color: $black;
+  border: 0px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+  border-radius: 50%;
+  right: -10px;
+  top: -10px;
+}
+
+.innercard {
+  border: 1px solid rgba($text, 0.1);
+  padding: 10px;
+  border-radius: $box-radius;
+  position: relative;
+  overflow: hidden;
+}
+
+.schemeTitle {
+  color: $text;
+  margin-bottom: 10px;
+}
+
+.schemeName {
+  color: $white;
+  font-family: $font-family-Condensed;
+  font-size: 1rem;
+  line-height: 1.245rem;
+  min-height: 2.5rem;
+  // height: 60px;
+}
+
+.fundManager {
+  color: $white;
+  font-family: $font-family-Condensed;
+  font-size: 0.8rem;
+}
+
+.expExit {
+  font-size: 0.7rem;
+  color: $white;
+  margin-bottom: 10px;
+  text-wrap: wrap;
+}
+
+.legendRow {
+  color: $text;
+  // display: flex;
+
+  .legend {
+    color: $text;
+    display: flex;
+    align-items: center;
+    padding: 0px 20px;
+    font-size: 0.8rem;
+    justify-items: start;
+
+    &:not(:first-child) {
+        background-color: #1e243b;
+      }
+
+    .legendBullet {
+      width: 15px !important;
+      height: 15px !important;
+      margin-right: 10px;
+      border-radius: 5px;
+    }
+
+    .stickyLegendName {
+      width: 75%;
+    }
+  }
+}
+
+.legendBullet {
+  width: 15px;
+  height: 15px;
+  min-width: 15px;
+  min-height: 15px;
+  // background-color: $color2;
+  margin-right: 5px;
+  border-radius: 5px;
+}
+
+.schemecolor1 {
+  background: #27ABBA !important;
+
+}
+
+.schemecolor2 {
+  background: #1AFC4B !important;
+}
+
+.schemecolor3 {
+  background-color: $color3 !important;
+}
+
+.schemecolor4 {
+  background-color: $color4 !important;
+}
+
+.schemecolor5 {
+  background-color: pink !important;
+}
+
+.factor {
+  color: $text;
+  text-align: center;
+  border: 1px solid $white;
+  margin: 20px 0px;
+  padding: 5px;
+  font-size: 0.8rem;
+}
+
+.ratingNo {
+  color: $text;
+  margin-top: 10px;
+
+  >div {
+    width: 20%;
+    text-align: center;
+    font-size: 0.8rem;
+
+    .bullet {
+      width: 15px;
+      height: 15px;
+      border-radius: 5px;
+      margin: auto;
+    }
+  }
+}
+
+.SchemeBulletName {
+  color: $text;
+  font-family: $font-family-Regular;
+  display: flex;
+  // font-size: 0.876rem;
+  font-size: 0.825rem;
+}
+
+.SchemeBullet {
+  width: 15px;
+  height: 15px;
+  border-radius: 5px;
+  margin: 5px;
+}
+
+.assetList {
+  padding: 10px;
+
+  >div {
+    border-top: 1px solid rgba($text, 0.1);
+    align-items: center;
+    padding: 10px 0px;
+  }
+}
+
+.assetBox {
+  color: $text;
+  font-family: $font-family-Regular;
+  text-align: center;
+  font-size: 1rem;
+  // background-color: $innerCardBg;
+  // border-radius: 10px;
+  // padding: 5px;
+  padding-bottom: 10px;
+  border-left: 2px solid $innerCardBg;
+  min-width: 70px;
+  margin: 5px 0px;
+
+  .smallLabel {
+    font-size: 0.7rem;
+    display: flex;
+    justify-content: space-between;
+    padding-left: 10px;
+  }
+
+  .progressBar {
+    background-color: transparent;
+  }
+}
+
+.overlapBar {
+  overflow: hidden;
+  margin: 30px 0px 0px 0px;
+
+  .overlapTitleBar {
+    display: flex;
+    align-items: end;
+
+    .overlapTitle {
+      color: $text;
+      font-size: 0.765rem;
+      font-family: $font-family-Condensed;
+    }
+  }
+
+  .overlapProgressBar {
+    margin-top: 5px;
+    display: flex;
+    background-color: $color2;
+
+    .overlapStrip {
+      height: 20px;
+      background-color: $black;
+    }
+
+    .schemeA {
+      opacity: 0.1;
+    }
+
+    .schemeB {
+      opacity: 0.3;
+    }
+
+    .schemeOverlap {
+      opacity: 0.2;
+      box-shadow: 0px 0px 2px rgba($black, 0.5) inset;
+    }
+  }
+}
+
+.value {
+  color: $text;
+  font-family: $font-family-Condensed;
+  font-size: 1rem;
+}
+
+.cardTitle {
+  color: $text;
+  font-size: 1rem;
+  padding: 10px 20px;
+  font-family: $font-family-Condensed;
+  border-bottom: 1px solid rgba($text, 0.1);
+  margin-bottom: 20px;
+}
+
+.title {
+  color: $text;
+  padding: 10px 20px;
+  font-family: $font-family-Condensed;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.accordionItem {
+  font-family: $font-family-Regular;
+  // color: $primary;
+  color: #fff;
+  // overflow: visible !important;
+  border-top: 1px solid rgba($text, 0.2);
+
+  >div {
+    overflow: visible !important;
+    // background-color: $black;
+    background-color: transparent;
+    padding: 0px 0px 10px 0px;
+    opacity: 0.6;
+  }
+
+  h3 {
+    background-color: $tabBarBg;
+    border-color: transparent;
+
+    button {
+      background-color: transparent !important;
+      padding: 10px 0px;
+    }
+  }
+
+  .labels {
+    font-size: 0.865rem;
+    font-weight: 100 !important;
+  }
+
+  .values {
+    font-size: 0.865rem;
+    font-weight: 100 !important;
+  }
+
+}
+
+
+.accoheader {
+  font-size: 0.765rem;
+  font-family: $font-family-Regular;
+  color: $text;
+  opacity: 0.5;
+}
+
+
+.actionButton {
+  @include button1;
+  // background-color: $primary;
+  border-radius: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 3px;
+  cursor: pointer;
+  text-align: center;
+
+  font-family: $font-family-Regular;
+  font-size: 0.85rem;
+  padding: 5px 10px;
+  // background-color: #09A9C8;
+  // color: #001F3D;
+  // border-radius: $box-radius;
+  // border: none;
+  // min-height: 32px;
+  // transition: all ease 0.4s;
+}
+
+.bikeIcon {
+  // box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  // background-color: $lightBlue3;
+  // border: blue 1px solid;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  /* height: 0%; */
+  /* padding-top: 100%; */
+  margin: auto;
+  overflow: hidden;
+}
+
+.PortfolioImage {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  padding: 5px;
+}
+
+.PortfoliosmallImage {
+  width: 150%;
+  height: 75%;
+  border-radius: 50%;
+  object-fit: cover;
+  padding: 5px;
+}
+
+.accordionContentHeading {
+  color: $text;
+  font-size: 0.9rem;
+  font-family: $font-family-Condensed;
+}
+
+// .drop {
+//   position: absolute;
+//   right: 0%;
+// }
+
+.accordionText {
+  font-size: 0.9rem;
+  font-family: $font-family-Condensed;
+  color: $text;
+}
+
+.accordionInvestment {
+  font-size: 0.7rem;
+  font-family: $font-family-Regular;
+  background-color: #dfeaf1;
+  border-right: 2px solid $red;
+  color: $black;
+}
+
+.accordionInvestmentAmount {
+  font-size: 0.9rem;
+}
+
+.investedTest {
+  font-family: $font-family-Regular;
+  font-size: 0.9rem;
+  color: $primary;
+}
+
+.investedAmount {
+  font-family: $font-family-Regular;
+  font-size: 1rem;
+  color: $black;
+}
+
+.investedDiv {
+  //   border: 1px solid $red;
+  border-right: 1px solid $red;
+}
+
+.labelRadio {
+  color: $primary;
+  font-size: 0.9rem;
+  font-family: $font-family-Regular;
+}
+
+.radioLabel {
+  color: $primary;
+  font-size: 0.75rem;
+  font-family: $font-family-Regular;
+}
+
+.filterIcon {
+  color: $primary;
+  cursor: pointer;
+  border: none;
+}
+
+.PopoverArrow {
+  color: $red;
+}
+
+.accordianContent {
+  // border: 1px solid $LightRed;
+  border-radius: 5px;
+  // background-color: $white;
+  // height: 7rem !important;
+}
+
+.errorMsg {
+  font-size: 0.6rem;
+  font-family: $font-family-Regular;
+  color: $red;
+}
+
+// .accordianContent[data-state="open"] {
+//   background-color: $red;
+//   height: 7rem !important;
+// }
+
+.contentText {
+  font-size: 0.7rem;
+  color: $text;
+  font-family: $font-family-Condensed;
+  opacity: 0.6;
+}
+
+.contentValue {
+  font-size: 0.9rem;
+  font-family: $font-family-Condensed;
+  color: $text;
+  white-space: nowrap;
+}
+
+.availableAmountText {
+  color: $red;
+  font-size: 0.7rem;
+  font-family: $font-family-Regular;
+}
+
+.availableAmount {
+  color: $black;
+  font-size: 0.9rem;
+  font-family: $font-family-Regular;
+}
+
+.popoverHeading {
+  font-family: $font-family-Condensed;
+  font-size: 0.9rem;
+  color: $red;
+  // display: inline-block;
+  padding-bottom: 1px;
+  position: relative;
+  cursor: pointer;
+}
+
+.popoverHeading::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  // height: 1px;
+  bottom: 0;
+  // left: 25%;
+  border-bottom: 1px solid $yellow;
+}
+
+.dialogHeading {
+  font-family: $font-family-Condensed;
+  font-size: 1.5rem;
+  color: $red;
+  // display: inline-block;
+  padding-bottom: 1px;
+  font-weight: 400;
+  // position: relative;
+  // cursor: pointer;
+}
+
+// .dialogHeading::before {
+//   content: "";
+//   position: absolute;
+//   width: 100%;
+//   // height: 1px;
+//   bottom: 0;
+//   // left: 25%;
+//   border-bottom: 1px solid $yellow;
+// }
+
+.filterApplyClear {
+  color: $red;
+  padding-bottom: 1px;
+  position: relative;
+  cursor: pointer;
+  font-family: $font-family-Regular;
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+
+.filterButton {
+  @include button2;
+  min-width: 55px !important;
+  height: 32px;
+  // padding: 0px 3px !important;
+  // min-width: 32px !important;
+  // background-color: hsl(190, 91%, 41%, 30%) !important;
+
+  svg {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+
+.filterApplyClear::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  // height: 1px;
+  bottom: 0;
+  // left: 25%;
+  border-bottom: 1px solid $yellow;
+  font-family: $font-family-Regular;
+}
+
+.forgotPasswordButton {
+  font-family: $font-family-Condensed;
+  font-size: 0.7rem;
+  color: $primary;
+  // display: inline-block;
+  padding-bottom: 1px;
+  position: relative;
+  cursor: pointer;
+}
+
+.forgotPasswordButton::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  // height: 1px;
+  bottom: 0;
+  // left: 25%;
+  border-bottom: 1px solid $yellow;
+}
+
+.editIcon {
+  background-color: $primary;
+  border-radius: 50%;
+  padding: 3px;
+  border: 1px solid $yellow;
+  cursor: pointer;
+}
+
+.hrTag {
+  border: 1px solid $lightBlue;
+}
+
+.loginButtons {
+  // color: #c00808;
+  border-radius: 10px;
+  position: relative;
+  // border-color: #05447a;
+  border: 1px solid $primary;
+  background: $white;
+  box-shadow: 0 5px 5px -2px rgba(0, 0, 0, 0.2);
+  // width: 100%;
+}
+
+.loginButtonHeading {
+  color: $primary;
+  font-family: $font-family-Condensed;
+  font-size: 0.9rem;
+}
+
+.loginIcon {
+  position: absolute;
+  right: 10%;
+  top: 25%;
+  color: $yellow;
+  font-family: $font-family-Regular;
+}
+
+.imageIcon {
+  width: 100%;
+  height: 2rem;
+}
+
+.headText {
+  font-family: $font-family-Regular;
+  font-size: 0.9rem;
+  color: $black;
+}
+
+.equityText {
+  background-color: $red;
+  color: $white;
+  border-radius: 10px;
+  font-size: 0.7rem;
+  font-family: $font-family-Regular;
+}
+
+.midCapText {
+  font-family: $font-family-Regular;
+  background-color: #f9e6e6;
+  color: $black;
+  border-radius: 10px;
+  font-size: 0.7rem;
+}
+
+.dilogBoxTag {
+  border: 1px solid $yellow;
+}
+
+.inputLabel {
+  @include inputLabel;
+}
+
+.inputField {
+  @include input;
+  // background-color: hsla(190, 91%, 41%, 0.3) !important;
+  width: 140px;
+}
+
+.inputField:focus {
+  @include inputFocus;
+}
+
+.inputField::placeholder {
+  @include inputPlaceholder;
+}
+
+.inputField::-webkit-calendar-picker-indicator {
+  filter: invert(1);
+}
+
+.inputField:focus::-webkit-calendar-picker-indicator {
+  filter: invert(0);
+}
+
+.ratingContainer {
+  color: white;
+}
+
+.star {
+  color: gray;
+}
+
+.selectedStar {
+  color: #faad14;
+}
+
+.inputDate[type="date"] {
+  background-color: $inputBackground;
+  box-shadow: 0 5px 5px -2px rgba(0, 0, 0, 0.2);
+  font-family: $font-family-Regular;
+  border: 1px solid #fff;
+  outline: none;
+  font-size: 0.9rem;
+}
+
+.inputDate[type="date"]::-webkit-calendar-picker-indicator {
+  color: $red !important;
+}
+
+.label {
+  color: $primary;
+  font-family: $font-family-Regular;
+}
+
+.inputGroup {
+  background-color: #e6edf2;
+  color: $primary;
+  border: 1px solid $white;
+  font-size: 0.7rem;
+}
+
+.inputGroupLumpsum {
+  box-shadow: 0 5px 5px -2px rgba(0, 0, 0, 0.2);
+  background-color: #e6edf2;
+  color: $primary;
+  border: 1px solid $white;
+  font-size: 0.7rem;
+}
+
+.inputLabelAmount {
+  color: $red;
+  font-size: 0.7rem;
+}
+
+.radioInput {
+  color: $primary;
+  border: 1px solid $primary;
+  cursor: pointer;
+}
+
+.popOverContent {
+  background-color: $lightRed2;
+  border: 1px solid $red;
+  border-radius: 5px;
+}
+
+.editIconLabel {
+  color: $primary;
+  font-size: 0.7rem;
+  font-family: $font-family-Condensed;
+  cursor: pointer;
+}
+
+.editIconLabel:hover {
+  color: $red;
+  transform: translateY(-3px);
+}
+
+.popoverFooter {
+  font-size: 0.6rem;
+  font-family: $font-family-Regular;
+  color: $red;
+}
+
+.dropdown {
+  @include dropdown;
+
+  option {
+    @include dropdownOption;
+  }
+}
+
+.dropdownFilter {
+  background-color: #d3d2d2;
+  box-shadow: 0 5px 5px -2px rgba(0, 0, 0, 0.2);
+  font-family: $font-family-Regular;
+  background-color: #9dcffb29 !important;
+  color: #4d4141;
+  border: 1px solid #fff;
+  outline: none;
+  font-size: 0.7rem;
+  padding: 0.2rem 0.5rem;
+  border-radius: 6px;
+}
+
+.dropdown::placeholder {
+  font-size: 0.5rem;
+}
+
+.jointAccDropdown {
+  width: 15rem;
+}
+
+.PopoverClose {
+  font-family: inherit;
+  border-radius: 100%;
+  height: 20px;
+  padding: 0;
+  width: 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: $white;
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  background-color: $primary;
+}
+
+.mainBox {
+  border: 1px solid #a8a8a8;
+  border-radius: 5px;
+  margin: 20px;
+}
+
+.transactSection {
+  cursor: pointer;
+}
+
+.transact {
+  color: $red;
+  font-size: 0.7rem;
+  font-family: $font-family-Regular;
+}
+
+.transactIcon {
+  color: $primary;
+}
+
+.transactPopover {
+  border: 1px solid $primary;
+  padding: 0.2rem;
+  background-color: #f0f1ef;
+}
+
+.noDataDiv {
+  position: relative;
+  height: 50vh;
+}
+
+.noData {
+  position: absolute;
+  top: 50%;
+  left: 45%;
+  font-size: 1rem;
+  font-family: $font-family-Regular;
+}
+
+.filterGroupBy {
+  color: $red;
+  font-size: 0.7rem;
+  font-family: $font-family-Regular;
+}
+
+.paymentCard {
+  position: relative;
+  background-color: $LightRed;
+  border-radius: $box-radius;
+  height: 100px;
+  //   padding: 10px 5px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  align-items: center;
+  text-align: center;
+
+  p {
+    font-size: small;
+    color: white;
+  }
+}
+
+.tick {
+  position: absolute;
+  right: -12px !important;
+  top: -12px;
+  /* width: 20px; */
+  /* height: 25px; */
+  background-color: $lightBlue2;
+  /* left: 0; */
+  border-radius: 20px;
+  display: inline-block;
+}
+
+.filtermode {
+  filter: grayscale(1) opacity(0.5);
+}
+
+.BankDiv {
+  cursor: pointer;
+}
+
+
+
+/////////////////////  new css ///////////////////////////
+
+.Title {
+  color: $primary;
+  font-family: $font-family-Condensed;
+  font-size: 1.3rem;
+}
+
+.mainCard {
+  @include Card;
+}
+
+.mainCardTab {
+  @include tabCard;
+  border-top: 1px solid rgba($grayBorderColor, 0.2);
+}
+
+.checkboxGroup {
+  display: flex;
+  // justify-content: center;
+  align-items: center;
+  margin: 5px 10px 5px 0px;
+
+  label {
+    display: flex;
+    cursor: pointer;
+    font-weight: 200;
+    font-family: $font-family-Condensed;
+
+    span {
+      display: block;
+      padding-left: 5px;
+      color: $text;
+      font-size: 14px;
+      width: calc(100% - 24px);
+    }
+
+    svg {
+      width: 24px;
+      height: 24px;
+    }
+  }
+}
+
+.iconColorGreen {
+  color: $iconGreen;
+  @include checkboxGreen;
+  margin-right: 5px;
+}
+
+.iconColorGray {
+  color: $iconGray;
+  @include checkboxGray;
+  margin-right: 5px;
+}
+
+.filterSection {
+  padding: 10px 15px;
+}
+
+.holdingWidth {
+  font-family: $font-family-Condensed;
+}
+
+.separator {
+  border-bottom: 1px solid $cardBorder;
+}
+
+.tableTextBlue {
+  font-size: $font-size;
+  font-family: $font-family-Regular;
+  color: $black;
+}
+
+.dialogIcon {
+  @include icon;
+}
+
+.expTblButtons {
+  @include iconContBtn;
+}
+
+.exploreIconBox {
+  // background-color: rgb(255, 255, 255);
+  border-radius: 100%;
+  // position: relative;
+  padding: 0px;
+  // width: 100%;
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.exporeButtonHeading {
+  @include buttonHeading;
+  font-weight: 700;
+}
+
+.portFolioMenuexporeButtonHeading {
+  @include portfolioMenubuttonHeading;
+  font-weight: 700;
+}
+
+.newGoal {
+  max-height: 40rem;
+  overflow-y: auto;
+}
+
+.menu {
+  position: relative;
+  z-index: 999;
+  display: flex;
+
+  button {
+    background-color: transparent;
+    color: $primary;
+    border: 1px solid $primary;
+  }
+}
+
+.nav {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background-color: $cardBg;
+  box-shadow: 0px 8px 10px 0px rgba(0, 0, 0, 0.1);
+  z-index: 1;
+  border-radius: 10px;
+}
+
+.navList {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+  display: flex;
+
+  li {
+    font-size: $normalFont;
+    padding: 2px 0px;
+    display: flex;
+    align-items: center;
+    text-wrap: nowrap;
+
+    >div {
+      padding-left: 0px !important;
+    }
+
+    a {
+      text-decoration: none;
+      color: $text;
+      padding: 5px 10px;
+      cursor: pointer;
+    }
+
+    label {
+      text-decoration: none;
+      color: $text;
+      padding: 2px 0px 2px 2px;
+      cursor: pointer;
+      font-weight: 200;
+      border: 1px solid $secondary;
+      border-radius: 20px;
+    }
+  }
+}
+
+.sortListNav {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background-color: #ffffff;
+  box-shadow: 0px 8px 10px 0px rgba(0, 0, 0, 0.1);
+  z-index: 1;
+  border-radius: 10px;
+  width: 350px;
+  padding: 15px;
+
+  .col {
+    padding-top: 5px;
+  }
+}
+
+
+.sortListNavList {
+  list-style-type: none;
+  padding: 0;
+  margin: 15px;
+  cursor: pointer;
+  overflow: hidden;
+  // overflow-y: scroll;
+  height: 250px;
+
+}
+
+.btnRightIcon {
+  border-radius: 50%;
+  margin: 0px -5px 0px 10px;
+  padding: 2px;
+  cursor: pointer;
+
+  svg {
+    width: 20px;
+    height: 15px;
+    border-radius: 50%;
+    margin: -2px -2px 0px 0px;
+    fill: $primary !important;
+
+    circle {
+      fill: $primary !important;
+    }
+
+    path {
+      fill: $primary !important;
+    }
+  }
+}
+
+.badgeStyle {
+  border: 1px solid #b4b4b4;
+  color: #999999 !important;
+  background-color: white !important;
+}
+
+.folioBox {
+  border: 1px solid #b4b4b4;
+  margin: 0px 135px 0px 135px;
+  border-radius: 15px;
+}
+
+.inputGroup {
+  background-color: $primary;
+  color: $white;
+  border: 1px solid $white;
+  font-size: 0.7rem;
+}
+
+.dialogButtons {
+  color: $white;
+  border-radius: 30px;
+  position: relative;
+  border: 1px solid $primary;
+  background: $primary;
+  box-shadow: 0 5px 5px -2px rgba(0, 0, 0, 0.2);
+}
+
+.dialogButtonHeading {
+  color: $white;
+}
+
+.dialogIconBox {
+  background-color: rgb(255, 255, 255);
+  border-radius: 100%;
+  padding: 5px;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dialogIcon2 {
+  color: $yellow;
+  width: 30px;
+  height: 30px;
+}
+
+.RedeemBox {
+  border: 1px solid #f8f8f8;
+  margin: 0px 15px 0px 15px;
+  border-radius: 15px;
+  padding: 5px 25px 5px 25px;
+  background-color: #f8f8f8;
+}
+
+.RedeemOption {
+  margin: 0px 15px 0px 15px;
+}
+
+.SwitchBox {
+  border: 1px solid #f8f8f8;
+  margin: 0px 15px 0px 15px;
+  border-radius: 15px;
+  padding: 5px 15px 5px 15px;
+  background-color: #f8f8f8;
+}
+
+.sortList {
+  border: 1px solid $primary;
+  border-radius: 15px;
+  padding: 0px 5px;
+  cursor: pointer;
+}
+
+.ActiveSortList {
+  background-color: $primary;
+  color: white;
+}
+
+.bb {
+  border-bottom: 1px solid rgba($grayBorderColor, 0.2);
+}
+
+.grayText {
+  color: $placeHolderColor !important;
+}
+
+// prgressbar css
+.progressBar {
+  width: 100%;
+  height: 10px;
+  background-color: rgba($text, 0.2);
+  overflow: hidden;
+}
+
+.progress {
+  height: 100%;
+  background-color: #4caf50;
+  /* Green color */
+  transition: width 0.3s ease-in-out;
+  border-radius: 0px 5px 5px 0px;
+}
+
+.iconColorGreen {
+  color: $iconGreen;
+  @include checkboxGreen;
+}
+
+.iconColorGray {
+  color: $iconGray;
+  @include checkboxGray;
+}
+
+.ratioTable {
+  color: $text;
+  width: 100%;
+  font-family: $font-family-Regular;
+
+  td {
+    vertical-align: center;
+    text-align: center;
+    padding: 10px 5px;
+    font-size: 0.9rem;
+  }
+
+  .schemeYear {
+    // text-align: center;
+    // background-color: #464646;
+    // border-radius: 5px;
+    // border: 1px solid rgba($text, 0.2);
+    // display: flex;
+    // justify-items: center;
+    // justify-content: center;
+    // align-items: center;
+    // width: 35px;
+    // height: 35px;
+    // font-size: 0.9rem;
+    // border-radius: 0.625rem;
+    // color: #ffffff;
+    // background-color: #09A9C8;
+
+    @include schemeYear;
+    margin: auto;
+  }
+
+  .schemeReturn {
+    color: $text;
+
+    >div {
+      width: 25%;
+      text-align: center;
+
+      .bullet {
+        width: 15px;
+        height: 15px;
+        border-radius: 5px;
+        margin: auto;
+      }
+    }
+  }
+}
+
+.schemeTable {
+  border-top: 1px solid rgba($text, 0.1);
+  border-left: 1px solid rgba($text, 0.1);
+  td{
+  border-right: 1px solid rgba($text, 0.1);
+  border-bottom: 1px solid rgba($text, 0.1);
+  &.tableColWidth {
+    width: 160px;
+    min-width: 160px;
+    @media (min-width: 767px) {
+    width: 16.66666667%;
+    max-width: 16.66666667%;
+    }
+  }
+  .schemeTopSection {
+  // padding-top: 10px;
+  // border-radius: 5px;
+  height: 100%;
+
+  .schemeColumn {
+    // border:1px solid rgba($text, 0.1);
+    border-left: 0px solid rgba($text, 0.1);
+    border-right: 0px solid rgba($text, 0.1);
+    background-color: $cardBg;
+    color: $text;
+    font-family: $font-family-Regular;
+    font-size: 0.875rem;
+    height: 100%;
+    position: relative;
+
+    .compareRow {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 5px 10px;
+      // height: 50px;
+      min-height: 50px;
+      border-top: 0px solid rgba($text, 0.1);
+
+      &:nth-child(even) {
+        background-color: rgba($text, 0.02);
+      }
+
+      &:last-of-type {
+        border-bottom: 0px solid rgba($text, 0.1) !important;
+      }
+    }
+
+    .compareRow2 {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 5px 10px;
+      border-top: 0px solid rgba($text, 0.1);
+
+      &:nth-child(even) {
+        background-color: rgba($text, 0.02);
+      }
+
+      &:last-of-type {
+        border-bottom: 0px solid rgba($text, 0.1) !important;
+      }
+    }
+  }
+}
+  }
+}
+
+.schemeTopSection {
+  // padding-top: 10px;
+  // border-radius: 5px;
+  height: 100%;
+
+  .schemeColumn {
+    // border:1px solid rgba($text, 0.1);
+    border-left: 1px solid rgba($text, 0.1);
+    border-right: 1px solid rgba($text, 0.1);
+    background-color: $cardBg;
+    color: $text;
+    font-family: $font-family-Regular;
+    font-size: 0.875rem;
+    height: 100%;
+    position: relative;
+
+    .compareRow {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 5px 10px;
+      // height: 50px;
+      min-height: 50px;
+      border-top: 1px solid rgba($text, 0.1);
+
+      &:nth-child(even) {
+        background-color: rgba($text, 0.02);
+      }
+
+      &:last-of-type {
+        border-bottom: 1px solid rgba($text, 0.1) !important;
+      }
+    }
+
+    .compareRow2 {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 5px 10px;
+      border-top: 1px solid rgba($text, 0.1);
+
+      &:nth-child(even) {
+        background-color: rgba($text, 0.02);
+      }
+
+      &:last-of-type {
+        border-bottom: 1px solid rgba($text, 0.1) !important;
+      }
+    }
+  }
+}
+
+.slidersGroup {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap; // helps with responsiveness
+}
+
+.sliderContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: $font-family-Regular !important;
+  font-size: 0.8rem !important;
+  color: #ffffff;
+}
+
+.sliderWrapper {
+  position: relative;
+  height: 200px;
+  // width: 40px;
+  width: 25px;
+  background: $darkBlueLatest;
+  // border: solid 1px $text;
+  border: solid 1px #FFF;
+  border-radius: 10px;
+  padding: 10px 0;
+  display: flex;
+  justify-content: center;
+}
+
+.slider {
+  writing-mode: bt-lr; // Enables vertical layout in some browsers
+  appearance: none; // Standard property
+  -webkit-appearance: none; // Chrome/Safari
+  -moz-appearance: none; // Firefox
+
+  width: auto;
+  height: 25px;
+  transform: rotate(-90deg);
+  position: absolute;
+  border-radius: 20px;
+  top: 79px;
+  background: transparent;
+
+  &::-webkit-slider-thumb {
+    appearance: none;
+    -webkit-appearance: none;
+    height: 25px;
+    width: 25px;
+    border-radius: 50%;
+    background: #2196F3;
+    border: none;
+    cursor: pointer;
+    margin-top: -15px;
+  }
+
+  &::-webkit-slider-runnable-track {
+    //background: transparent;
+    height: 5px;
+  }
+
+  &::-moz-range-thumb {
+    height: 25px;
+    width: 25px;
+    border-radius: 50%;
+    background: #2196F3;
+    border: none;
+    cursor: pointer;
+    margin-top: -15px;
+  }
+
+  &::-moz-range-track {
+    // background: transparent;
+    height: 5px;
+  }
+
+  &::-ms-thumb {
+    height: 25px;
+    width: 25px;
+    border-radius: 50%;
+    background: #2196F3;
+    border: none;
+    cursor: pointer;
+    margin-top: -15px;
+  }
+
+  &::-ms-track {
+    // background: transparent;
+    height: 5px;
+    border-color: transparent;
+    color: transparent;
+  }
+}
+
+.slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 25px;
+  width: 25px;
+  border-radius: 50%;
+  transform: rotate(-90deg);
+  // background: #2196F3;
+  cursor: pointer;
+  border: none;
+  margin-top: -10px;
+  margin-left: 10px;
+  position: relative;
+  background-color: var(--thumb-color, #2196F3);
+  // background-image:
+  //   radial-gradient(circle, white 2px, transparent 2px), // small white dot
+  //   linear-gradient(to right, white 1px, white 1px); // horizontal line
+  background-repeat: no-repeat;
+  background-position: center center, center center;
+  background-size: 4px 4px, 100% 1px; // dot size and line size
+}
+
+.slider::-moz-range-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 25px;
+  width: 25px;
+  border-radius: 50%;
+  transform: rotate(-90deg);
+  // background: #2196F3;
+  cursor: pointer;
+  border: none;
+  margin-top: -10px;
+  margin-left: 10px;
+  position: relative;
+  background-color: var(--thumb-color, #2196F3);
+  // background-image:
+  //   radial-gradient(circle, white 2px, transparent 2px), // small white dot
+  //   linear-gradient(to right, white 1px, white 1px); // horizontal line
+  background-repeat: no-repeat;
+  background-position: center center, center center;
+  background-size: 4px 4px, 100% 1px; // dot size and line size
+}
+
+.slider::-webkit-slider-runnable-track {
+  // background: #444;
+  height: 5px;
+}
+
+.sliderLine {
+  writing-mode: bt-lr; // Enables vertical layout in some browsers
+  appearance: none; // Standard property
+  -webkit-appearance: none; // Chrome/Safari
+  -moz-appearance: none; // Firefox
+
+  width: 200px;
+  height: 25px;
+  transform: rotate(-90deg);
+  position: absolute;
+  border-radius: 20px;
+  top: 79px;
+  // background: #e3e4e42e;
+  background: transparent;
+
+  &::-webkit-slider-thumb {
+    appearance: none;
+    -webkit-appearance: none;
+    height: 25px;
+    width: 25px;
+    border-radius: 50%;
+    background: $card1;
+    border: none;
+    cursor: pointer;
+    margin-top: -15px;
+  }
+
+  &::-webkit-slider-runnable-track {
+    //background: transparent;
+    height: 5px;
+  }
+
+  &::-moz-range-thumb {
+    height: 25px;
+    width: 25px;
+    border-radius: 50%;
+    background: $card1;
+    border: none;
+    cursor: pointer;
+    margin-top: -15px;
+  }
+
+  &::-moz-range-track {
+    // background: transparent;
+    height: 5px;
+  }
+
+  &::-ms-thumb {
+    height: 25px;
+    width: 25px;
+    border-radius: 50%;
+    background: $card1;
+    border: none;
+    cursor: pointer;
+    margin-top: -15px;
+  }
+
+  &::-ms-track {
+    // background: transparent;
+    height: 5px;
+    border-color: transparent;
+    color: transparent;
+  }
+}
+
+.sliderLine::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  height: 25px;
+  width: 25px;
+  border-radius: 50%;
+  transform: rotate(-90deg);
+  background: transparent;
+  cursor: pointer;
+  border: none;
+  margin-top: -15px;
+  position: relative;
+  background-image:
+    radial-gradient(circle, white 2px, transparent 2px), // small white dot
+    linear-gradient(to right, white 1px, white 1px); // horizontal line
+  background-repeat: no-repeat;
+  background-position: center center, center center;
+  background-size: 4px 4px, 100% 1px; // dot size and line size
+}
+
+.sliderLine::-moz-slider-thumb {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  height: 25px;
+  width: 25px;
+  border-radius: 50%;
+  transform: rotate(-90deg);
+  background: transparent;
+  cursor: pointer;
+  border: none;
+  margin-top: -15px;
+  position: relative;
+  background-image:
+    radial-gradient(circle, white 2px, transparent 2px), // small white dot
+    linear-gradient(to right, white 1px, white 1px); // horizontal line
+  background-repeat: no-repeat;
+  background-position: center center, center center;
+  background-size: 4px 4px, 100% 1px; // dot size and line size
+}
+
+.sliderLine::-webkit-slider-runnable-track {
+  // background: #444;
+  height: 5px;
+}
+
+.sliderLabel {
+  margin: 10px 0;
+}
+
+.chartTabLight {
+  @include text-color(light);
+  cursor: pointer;
+}
+
+.chartTabDark {
+  @include text-color(dark);
+}
+
+.note {
+  font-size: 0.7rem;
+}
+
+.tickMark {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+}
+
+.result {
+  span {
+    background-color: green;
+    padding: 1px 3px;
+    border-radius: 3px;
+  }
+}
+
+.performanceSlider {
+  // z-index: 0;
+  // box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.1) inset;
+  // padding: 10px;
+
+  p:nth-child(odd) {
+    @include smallText;
+    margin: 0;
+  }
+
+  p:nth-child(even) {
+    @include xsText;
+    margin: 0;
+    color: $text;
+  }
+}
+
+
+.content p {
+  @include noteBox;
+  font-size: $minRadi !important;
+}
+
+.content p.dark {
+  @include noteBox;
+  font-size: $minRadi !important;
+  color: $text;
+}
+
+.noteSmall {
+  @include noteBox;
+  font-size: $minRadi !important;
+}
+
+p.note {
+  margin: 0px !important;
+}
+
+.TabListBg {
+  background-color: $tabBgContainer;
+  padding: 5px 5px 5px 0px;
+  margin: 5px 10px 5px 0px;
+  border-radius: $box-radius;
+
+  >div {
+    margin: 0px;
+  }
+}
+
+.TabTrigger {
+  font-family: $font-family-Condensed;
+  border: none;
+  padding: 10px 33px;
+  background: transparent;
+  color: $text;
+  border-radius: 6px;
+  @media (max-width: 767px) {
+        padding: 10px 20px;
+    }
+
+  &[data-state="active"] {
+    color: $black;
+    border-radius: $box-radius;
+    background-color: $tagBgActive;
+    border: none;
+    font-size: $font-size;
+    min-height: 32px;
+    transition: all ease 0.4s;
+  }
+}

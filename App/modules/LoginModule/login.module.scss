@@ -1,0 +1,624 @@
+@import "../../../styles/variable.scss";
+@import "../../../styles/mixin.scss";
+
+// .parentContainer {
+//   background: $primary !important;
+// }
+
+.bg {
+  background-size: cover;
+  background-position: bottom;
+}
+
+.parentContainer {
+  // background-color: #000;
+  background-color: rgba(0, 0, 0, 0.8);
+  min-height: 100vh;
+  align-items: center;
+}
+
+.bgImage {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: bottom;
+  z-index: 0;
+  opacity: 0.2;
+}
+
+.authShadow{
+  background-color: #040407b3;
+  max-width: 500px;
+}
+
+.logo {
+  // display: flex;
+  // align-items: start;
+  // justify-content: left;
+  // padding-top: 1.5rem;
+  // // padding-left: 10%;
+  // position: fixed;
+  // top: 0px;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.logo img {
+  // width: 10%;
+  width: 120px;
+  // background-color: $white;
+  border-radius: 10px;
+  margin-left: 20px;
+}
+
+.cornerImage {
+  background-image: url("../../../public/LoginBg_1.png") !important;
+  background-repeat: no-repeat;
+  background-position: -21%;
+  background-size: 43% 93%;
+  background-position-y: 435%;
+  margin-right: auto;
+}
+
+.centerImage {
+  background-position: 50% 0%;
+  background-image: url("../../../public/LoginBg_2.png") !important;
+  background-repeat: no-repeat;
+  background-size: 66%;
+  height: 100vh;
+}
+
+.LoginForm {
+  margin-top: 8%;
+  margin-bottom: 10%;
+  padding: 1rem 0rem;
+  background-color: #8bbae392;
+  text-align: center;
+  border-radius: 1rem;
+  border: 5px solid #8bbae392;
+}
+
+.NewLoginForm {
+  background-color: $white;
+  border-radius: 0.2rem;
+  box-shadow: 4px 10px 10px #d8dce7c4;
+  border: 1px solid $primary;
+}
+
+.LoginHeading {
+  margin-top: 20%;
+  color: $white;
+  font-family: $font-family-Condensed;
+}
+
+.textIcon {
+  display: flex;
+  border: 1px solid $primary;
+  background-color: $white;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  padding: 0.2rem;
+  height: 2.2rem;
+  margin: 0.9rem;
+  margin-bottom: 1.5rem;
+}
+
+.Icons {
+  background-color: $white;
+  border-right: 1px solid $red;
+  color: $primary;
+  padding-right: 0.4rem;
+}
+
+.eyeIcon {
+  background-color: $white;
+}
+
+.textIcon input {
+  border: none;
+  outline: none;
+  background-color: $white;
+  width: 11.5rem;
+}
+
+.loginButton {
+  display: inline-block;
+  // height: 1.9rem;
+  font-size: 1rem;
+  border-radius: 2rem;
+  background-color: $primary;
+  width: 80%;
+  border: 1px solid $primary;
+  color: $yellow;
+  // padding: 0px 10px;
+  // margin-bottom: 2rem;
+  box-shadow: 1px 1px 1px #9dcffb;
+  font-family: $font-family-Regular;
+}
+
+.Forgetbutton {
+  box-shadow: 1px 1px 1px #9dcffb;
+  font-size: 0.6rem;
+  border-radius: 2rem;
+  background-color: $primary;
+  border: 1px solid #9dcffb;
+  color: #9dcffb;
+  font-family: $font-family-Regular;
+}
+
+.question {
+  font-family: $font-family-Regular;
+  color: $white;
+  font-size: 0.6rem;
+}
+
+// .fptxt {
+//   flex: 2;
+// }
+
+.circleIcon {
+  padding: 0.25rem 0.35rem;
+  background: $primary;
+  border-radius: 50%;
+  border: 1px solid #9dcffb;
+}
+
+.LoginEyeOpen {
+  background: $white;
+  color: $primary;
+  font-size: 1rem;
+  margin-right: 0.2rem;
+}
+
+.LoginEyeClosed {
+  background: $white;
+  color: $primary;
+  font-size: 1rem;
+  margin-right: 0.2rem;
+}
+
+.Loginiconcon {
+  color: #9dcffb;
+  font-size: 1.1rem;
+}
+
+.ErrorVali {
+  color: $LightRed;
+  font-size: 0.7rem;
+}
+
+.ErrorValidation {
+  color: $LightRed;
+  font-size: 0.6rem;
+  position: absolute;
+  margin-top: -1.5rem;
+  margin-left: -11rem;
+  width: 15rem;
+}
+
+.ErrorValidationps {
+  color: $LightRed;
+  font-size: 0.6rem;
+  position: absolute;
+  margin-top: -1.5rem;
+  margin-left: -7.3rem;
+  width: 15rem;
+}
+
+.size {
+  font-size: larger !important;
+}
+
+// ------------button
+
+.mybtnclass32 {
+  border-radius: 2rem;
+  box-shadow: rgba(45, 35, 66, 0.4) 0px 2px 4px,
+    rgba(45, 35, 66, 0.3) 0px 0px 0px -3px, rgba(58, 65, 111, 0.5) 0px 3px 0px;
+  background-color: $primary;
+  cursor: pointer;
+  justify-content: center;
+  transition: box-shadow 0.15s ease 0s, transform 0.15s ease 0s;
+  user-select: none;
+}
+
+.mybtnclass32:hover {
+  box-shadow: rgba(45, 35, 66, 0.4) 0px 2px 4px,
+    rgba(45, 35, 66, 0.3) 0px 7px 13px -3px, rgba(58, 65, 111, 0.5) 0px -3px 0px;
+  transform: translateY(-2px);
+}
+
+.mybtnclass32:active {
+  // box-shadow: rgb(60, 79, 224) 0px 3px 7px inset;
+  transform: translateY(2px);
+}
+
+.mybtnclass {
+  border-radius: 2rem;
+  box-shadow: rgba(45, 35, 66, 0.4) 0px 2px 4px,
+    rgba(45, 35, 66, 0.3) 0px 0px 0px -3px, rgba(58, 65, 111, 0.5) 0px 3px 0px;
+  cursor: pointer;
+  justify-content: center;
+  transition: box-shadow 0.15s ease 0s, transform 0.15s ease 0s;
+  user-select: none;
+}
+
+// .mybtnclass32:focus {
+//     box-shadow: rgba(45, 35, 66, 0.4) 0px 2px 4px,
+//         rgba(45, 35, 66, 0.3) 0px 7px 13px 3px,
+//         rgba(58, 65, 111, 0.5) 0px -3px 0px;
+//     border: 1px solid red;
+
+// }
+
+.mybtnclass:hover {
+  box-shadow: rgba(45, 35, 66, 0.4) 0px 2px 4px,
+    rgba(45, 35, 66, 0.3) 0px 7px 13px -3px, rgba(58, 65, 111, 0.5) 0px -3px 0px;
+  transform: translateY(-2px);
+}
+
+.mybtnclass:active {
+  // box-shadow: rgb(60, 79, 224) 0px 3px 7px;
+  transform: translateY(-2px);
+}
+
+.mybtnclass:focus {
+  box-shadow: rgba(45, 35, 66, 0.4) 0px 2px 4px,
+    rgba(45, 35, 66, 0.3) 0px 7px 13px -3px, rgba(58, 65, 111, 0.5) 0px -3px 0px;
+}
+
+@media (max-width: 450px) {
+  // .logo img {
+  //   width: 20%;
+  // }
+
+  .LoginForm {
+    margin-top: 25%;
+  }
+
+  .ErrorValidation {
+    margin-left: -11.5rem;
+  }
+
+  .centerImage {
+    background-size: 256%;
+  }
+
+  .LoginEyeOpen {
+    color: $primary;
+    font-size: 1rem;
+    margin-right: 1rem;
+  }
+
+  .LoginEyeClosed {
+    background: $white;
+    color: $primary;
+    font-size: 1rem;
+    margin-right: 1rem;
+  }
+
+  .cornerImage {
+    height: 100vh;
+    background-position-y: 170%;
+    background-position: -489% 102%;
+    background-size: 91% 44%;
+  }
+}
+
+@media only screen and (min-device-width: 451px) and (max-device-width: 960px) {
+  .circleIcon {
+    padding: 0.25rem 1rem;
+    border-radius: 50%;
+  }
+
+  .size {
+    font-size: x-large !important;
+  }
+
+  .logo img {
+    margin-top: 10%;
+    width: 20%;
+  }
+
+  .textIcon {
+    height: 5vh;
+  }
+
+  .Icons {
+    font-size: 1.5rem;
+    // margin-top: -0.5rem;
+  }
+
+  .LoginEyeOpen {
+    font-size: 1.5rem;
+    // margin-top: -0.5rem;
+  }
+
+  .LoginEyeClosed {
+    font-size: 1.5rem;
+    margin-top: -0.5rem;
+  }
+
+  .textIcon input {
+    width: 22.2rem;
+    font-size: 1rem;
+  }
+
+  .LoginForm {
+    margin-top: 25%;
+    height: 55vh;
+    line-height: 3rem;
+  }
+
+  .LoginHeading {
+    font-size: 1.5rem;
+  }
+
+  .loginButton {
+    font-size: 1.5rem;
+    text-align: center;
+    height: 3rem;
+  }
+
+  .question {
+    font-size: 1rem;
+  }
+
+  .Forgetbutton {
+    font-size: 0.9rem;
+    // height: 2.5rem;
+  }
+
+  .centerImage {
+    background-size: 256%;
+  }
+
+  .ErrorValidation {
+    color: $LightRed;
+    font-size: 0.9rem;
+    position: absolute;
+    margin-top: -2.5rem;
+    margin-left: -15rem;
+  }
+
+  .ErrorValidationps {
+    color: $LightRed;
+    font-size: 0.9rem;
+    position: absolute;
+    margin-top: -1.5rem;
+    margin-left: -13.4rem;
+    width: 50%;
+    line-height: 1rem;
+  }
+
+  .cornerImage {
+    height: 100vh;
+    background-position-y: 170%;
+    background-position: -419% 135%;
+    background-size: 93% 60%;
+  }
+}
+
+// Style
+.passIcon {
+  height: 3rem;
+  position: relative;
+}
+
+.goEye {
+  position: absolute;
+  right: 2%;
+  top: 25%;
+  color: $primary;
+  cursor: pointer;
+}
+
+.loginSvg {
+  // height: 100%;
+  height: 100vh;
+  width: 100%;
+  object-fit: cover;
+  position: sticky;
+  right: 0;
+  top: 0;
+  // background-repeat: repeat-y;
+}
+
+.svgIconDiv {
+  width: auto;
+}
+
+.LoginHeadingNew {
+  margin-top: 20%;
+  color: $red;
+  font-size: 2rem;
+  font-family: $font-family-Condensed;
+  font-weight: 600;
+}
+
+.inputField {
+  @include input;
+}
+
+.inputField:focus {
+  // background-color: $black;
+  // color: $black;
+  // font-family: $font-family-Regular;
+  @include inputFocus
+}
+
+.inputField::placeholder {
+  // color: $placeHolderColor;
+  // font-size: 0.9rem;
+  // font-family: $font-family-Regular;
+  @include inputPlaceholder;
+}
+
+.labelSize {
+  font-size: 14px;
+
+}
+
+.forgotPasswordButton {
+  font-family: $font-family-Condensed;
+  font-size: 14px;
+  color: $color2;
+  // display: inline-block;
+  padding-bottom: 1px;
+  position: relative;
+}
+
+// .forgotPasswordButton::before {
+//   content: "";
+//   position: absolute;
+//   width: 100%;
+//   // height: 1px;
+//   bottom: 0;
+//   // left: 25%;
+//   border-bottom: 1px solid $color2;
+// }
+
+.forgotPasswordButton {
+  cursor: pointer;
+}
+
+.forgotPasswordButton::placeholder {
+  color: $placeHolderColor;
+  font-size: 0.9rem;
+  font-family: $font-family-Regular;
+}
+
+.loginButtons {
+  @include button1;
+  // color: $red;
+  border-radius: 10px;
+  position: relative;
+  // border-color: $primary;
+  // border: 1px solid $primary;
+  // background: $primary;
+  box-shadow: 0 5px 5px -2px rgba(0, 0, 0, 0.2);
+}
+
+.loginButtonHeading {
+  font-family: $font-family-Regular;
+  color: $white;
+  padding: 5px 0px;
+  // background-color: #05447A;
+  // border-radius: 10%;
+}
+
+.loginIcon {
+  position: absolute;
+  right: 10%;
+  top: 25%;
+  color: $yellow;
+}
+
+.registerLink {
+  font-family: $font-family-Regular;
+  color: $primary;
+  font-size: 0.9rem;
+}
+
+.regiterButton {
+  font-family: $font-family-Regular;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.hrLine {
+  border: 1px dashed $red;
+}
+
+.Error {
+  color: $LightRed;
+  font-size: 0.6rem;
+  // position: absolute;
+  // margin-top: -1.5rem;
+  // margin-left: -11rem;
+  // width: 15rem;
+}
+
+.form-control :focus {
+  border-color: $white;
+  outline: none;
+  -webkit-box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075),
+    0 0 8px rgba(102, 175, 233, 0.6);
+  box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075),
+    0 0 8px rgba(102, 175, 233, 0.6);
+}
+
+.loginDesignSvg {
+  background-image: url("../../../public/LoginDesignFull.svg") !important;
+  background-repeat: repeat-y;
+  object-fit: contain;
+}
+
+.leftDiv {
+  background-color: $lightBlue;
+}
+
+.inputBox {
+  // height: 4rem;
+  margin-top: 20px;
+  text-align: left;
+  color: $inputColor !important;
+
+  label {
+    @include inputLabel;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .mainScreen {
+    padding: 2rem;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .LoginHeadingNew {
+    padding: 2% 0%;
+    margin-top: 2%;
+    margin-bottom: 2%;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .loginDesignSvg {
+    height: 100%;
+  }
+}
+
+.loginTabRow {
+  // background-color: $lightBlue;
+  background-color: $tabBgContainer;
+  // border: 1px solid $cardBorder;
+  display: flex;
+  border-radius: $box-radius;
+  padding: 5px;
+  margin: 20px auto auto auto;
+  max-width: 300px;
+
+  // justify-content: space-evenly;
+  .loginTab {
+    width: 50%;
+    padding-bottom: 5px;
+    color: $text;
+  }
+
+  .loginActiveTab {
+    background-color: $tagBgActive;
+    border-radius: $box-radius;
+    width: 50%;
+    padding-bottom: 5px;
+
+    .regiterButton {
+      color: $white;
+    }
+  }
+}
+
+.text {
+  color: $primary;
+}

@@ -1,0 +1,335 @@
+@import "../../../styles/variable.scss";
+@import "../../../styles/mixin.scss";
+
+.contactUs {
+    color: white;
+}
+
+.headerSection {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.heading {
+    font-size: 28px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.subheading {
+    font-size: 54px;
+    max-width: 624px;
+    width: 100%;
+    text-align: center;
+    word-break: break-word;
+}
+
+.contentSection {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.socialIcons {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+
+    svg {
+        background-color: $darkBlue2; // Blue background
+        color: white;
+        border-radius: 50%;
+        width: 40px;
+        height: 40px;
+        padding: 10px;
+        cursor: pointer;
+        transition: 0.3s ease;
+
+        &:hover {
+            background-color: $darkBlue2;
+            transform: scale(1.1);
+        }
+    }
+
+    a {
+        color: white;
+        text-decoration: none;
+    }
+}
+
+.emailSection {
+    @include Card;
+    // background: $card1;
+    border-radius: 8px;
+    margin: 60px auto 40px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    color: #ffffff;
+    max-width: 500px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+
+    .emailIcon {
+        font-size: 36px;
+        color: #0d67a2;
+        margin-bottom: 10px;
+    }
+
+    .emailTitle {
+        font-weight: 600;
+        margin-bottom: 8px;
+    }
+
+    .emailText {
+        font-size: 16px;
+        margin: 2px 0;
+    }
+}
+
+.branchSection {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.branchCard {
+    @include Card;
+    // background: #fff;
+    padding: 20px 30px;
+    border-radius: 8px;
+    width: 220px;
+    color: #fff;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+    text-align: center;
+    transition:
+        box-shadow 0.3s ease,
+        transform 0.3s ease;
+
+    &:hover {
+        box-shadow: 0 8px 24px rgba(13, 103, 162, 0.3);
+        transform: translateY(-4px);
+    }
+
+    .mapIcon {
+        font-size: 28px;
+        color: #0d67a2;
+        margin-bottom: 8px;
+    }
+
+    .branchTitle {
+        font-weight: 600;
+        font-size: 16px;
+        margin: 0;
+    }
+
+    .branchPhone {
+        font-size: 15px;
+        margin-top: 4px;
+        color: #fff;
+    }
+}
+
+.infoWrapper {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 2rem;
+    margin-top: 4rem;
+
+    @media (max-width: 768px) {
+        justify-content: center;
+    }
+}
+
+.rightBox {
+    flex: 1;
+    min-width: 280px;
+    max-width: 50%;
+}
+
+.leftHeading {
+    margin-bottom: 1rem;
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 1.2em;
+    letter-spacing: -1px;
+    max-width: 368px;
+}
+
+.leftText {
+    font-size: 1rem;
+    margin-bottom: 2rem;
+    line-height: 1.6;
+    font-weight: 400;
+    margin: 0px 0px -5px 0px;
+    max-width: 312px;
+}
+
+.accordionHeader {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    text-align: left;
+    cursor: pointer;
+
+    @media (max-width: 767px) {
+        justify-content: center;
+    }
+}
+
+.accordionItem {
+    border-bottom: 0.5px solid white;
+    margin-bottom: 10px;
+}
+
+.accordionContent {
+    margin-bottom: 10px;
+    font-size: 85%;
+}
+
+.content {
+    display: flex;
+    color: #0d67a2;
+}
+
+.svgPlus {
+    cursor: pointer;
+}
+
+.mapSection {
+    margin-top: 20px;
+}
+
+// New styles for the contact form
+.contact_section {
+    background: linear-gradient(135deg, #081225, #0d1b3d);
+    color: #fff;
+}
+
+.contact_tag {
+    color: #4da3ff;
+    letter-spacing: 2px;
+    font-size: 14px;
+}
+
+.contact_title {
+    font-size: 48px;
+}
+
+.contact_title span {
+    color: #4da3ff;
+}
+
+.contact_desc {
+    color: #cbd5e1;
+    margin-top: 15px;
+}
+
+.social_icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    border: 1px solid #2c3b63;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: 0.3s;
+
+    a {
+        color: white;
+        text-decoration: none;
+    }
+}
+
+.social_icon:hover {
+    background: #21468b;
+}
+
+/* Email Card */
+.email_card {
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 16px;
+    padding: 30px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.email_row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #d1d5db;
+    margin-bottom: 10px;
+
+    a {
+        color: #d1d5db;
+        text-decoration: none;
+        transition: 0.3s;
+
+        &:hover {
+            color: #4da3ff;
+        }
+    }
+}
+
+/* Location Cards */
+.location_card {
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 14px;
+    padding: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    transition: 0.3s;
+    transition: all 0.25s ease;
+}
+
+.location_card:hover {
+    transform: translateY(-5px);
+    border-color: #21468b;
+}
+
+.location_card .icon {
+    color: #4da3ff;
+    font-size: 20px;
+}
+
+.location_card h6 {
+    margin-top: 8px;
+}
+
+.location_card p {
+    color: #cbd5e1;
+    font-size: 14px;
+}
+
+/* Footer */
+.footer_bar {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 15px 20px;
+    border-radius: 12px;
+    color: #cbd5e1;
+    font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .contact_title {
+        font-size: 34px;
+    }
+}
+
+.map_card {
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 16px;
+    padding: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.map_card iframe {
+    border-radius: 12px;
+}
